@@ -6,9 +6,9 @@
     {
       "id": "lightcone",
       "name": "光锥 · 全部",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "猫卡",
-      "summary": "《崩坏：星穹铁道》全部光锥 172 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途、技能（叠影 1 阶）与故事来自 StarRailRes 数据。",
+      "summary": "《崩坏：星穹铁道》全部光锥 172 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途与光锥故事（牌义）来自 StarRailRes 数据。",
       "tags": [
         "同人",
         "星穹铁道",
@@ -17,20 +17,20 @@
       ],
       "order": 10,
       "cardCount": 172,
-      "size": 11831938,
-      "sha256": "ca8a58876f8fdb58c6e47a203f1c5ed2cc85ca268bd50431b3d76a8e45c70b89",
+      "size": 11822466,
+      "sha256": "de83bd61ed33a0a2cf0c5bf2f1265d54c92bfe9d377bfe7399181c20216903c7",
       "cover": "covers/lightcone.jpg",
-      "pack": "packs/lightcone/1.0.0.zip",
+      "pack": "packs/lightcone/1.0.1.zip",
       "minAppVersion": "3.0.5",
       "license": "个人非商业同人二创；游戏素材与文本权利归米哈游（HoYoverse）所有；数据来源 Mar-7th/StarRailRes（AGPL-3.0）",
-      "attribution": "光锥插画、光锥名称、命途名称、技能与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
+      "attribution": "光锥插画、光锥名称、命途名称与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
     },
     {
       "id": "lightcone3",
       "name": "光锥 · 三星",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "猫卡",
-      "summary": "《崩坏：星穹铁道》三星光锥 25 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途、技能（叠影 1 阶）与故事来自 StarRailRes 数据。",
+      "summary": "《崩坏：星穹铁道》三星光锥 25 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途与光锥故事（牌义）来自 StarRailRes 数据。",
       "tags": [
         "同人",
         "星穹铁道",
@@ -39,20 +39,20 @@
       ],
       "order": 20,
       "cardCount": 25,
-      "size": 2229330,
-      "sha256": "f6c132cf69411c53fdce26a301ee6e64cea77d1022666a08f2a0d39ecf2cdd8f",
+      "size": 2229005,
+      "sha256": "8950ffd11dc48e32352176f11f387a32118a61c9a8eb4bcfe472bfebd309b06a",
       "cover": "covers/lightcone3.jpg",
-      "pack": "packs/lightcone3/1.0.0.zip",
+      "pack": "packs/lightcone3/1.0.1.zip",
       "minAppVersion": "3.0.5",
       "license": "个人非商业同人二创；游戏素材与文本权利归米哈游（HoYoverse）所有；数据来源 Mar-7th/StarRailRes（AGPL-3.0）",
-      "attribution": "光锥插画、光锥名称、命途名称、技能与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
+      "attribution": "光锥插画、光锥名称、命途名称与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
     },
     {
       "id": "lightcone4",
       "name": "光锥 · 四星",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "猫卡",
-      "summary": "《崩坏：星穹铁道》四星光锥 74 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途、技能（叠影 1 阶）与故事来自 StarRailRes 数据。",
+      "summary": "《崩坏：星穹铁道》四星光锥 74 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途与光锥故事（牌义）来自 StarRailRes 数据。",
       "tags": [
         "同人",
         "星穹铁道",
@@ -61,20 +61,20 @@
       ],
       "order": 30,
       "cardCount": 74,
-      "size": 4818071,
-      "sha256": "45dc59a4d7689036cd16d1082c33e8b04a9e566d2db7650d901285881421e594",
+      "size": 4815195,
+      "sha256": "492c1b00048a2409da4ad8afb1579d8e2236fdaed7ee8d21198f4937aad1dee1",
       "cover": "covers/lightcone4.jpg",
-      "pack": "packs/lightcone4/1.0.0.zip",
+      "pack": "packs/lightcone4/1.0.1.zip",
       "minAppVersion": "3.0.5",
       "license": "个人非商业同人二创；游戏素材与文本权利归米哈游（HoYoverse）所有；数据来源 Mar-7th/StarRailRes（AGPL-3.0）",
-      "attribution": "光锥插画、光锥名称、命途名称、技能与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
+      "attribution": "光锥插画、光锥名称、命途名称与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
     },
     {
       "id": "lightcone5",
       "name": "光锥 · 五星",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "猫卡",
-      "summary": "《崩坏：星穹铁道》五星光锥 73 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途、技能（叠影 1 阶）与故事来自 StarRailRes 数据。",
+      "summary": "《崩坏：星穹铁道》五星光锥 73 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途与光锥故事（牌义）来自 StarRailRes 数据。",
       "tags": [
         "同人",
         "星穹铁道",
@@ -83,13 +83,13 @@
       ],
       "order": 40,
       "cardCount": 73,
-      "size": 5079110,
-      "sha256": "dadd9608be4bd34242fc2e5b3cbe63979818f1a4dd9b1bade9a7db6e7383f7fe",
+      "size": 5073598,
+      "sha256": "4c652594bc656400432ef584fc5d00c217ea489634daa846fd6bb72c0a60a6fb",
       "cover": "covers/lightcone5.jpg",
-      "pack": "packs/lightcone5/1.0.0.zip",
+      "pack": "packs/lightcone5/1.0.1.zip",
       "minAppVersion": "3.0.5",
       "license": "个人非商业同人二创；游戏素材与文本权利归米哈游（HoYoverse）所有；数据来源 Mar-7th/StarRailRes（AGPL-3.0）",
-      "attribution": "光锥插画、光锥名称、命途名称、技能与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
+      "attribution": "光锥插画、光锥名称、命途名称与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
     },
     {
       "id": "mingtu",

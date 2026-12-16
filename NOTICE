@@ -71,9 +71,11 @@ note 与卷首「空白」牌的 meaning 中保留了素材说明；下载包内
 
 素材来源与加工：
 
-  · 牌组中的光锥名称、命途、技能（叠影 1 阶）与光锥故事等游戏文本，
-    来自 Mar-7th/StarRailRes 的 light_cones.json / light_cone_ranks.json /
-    paths.json，内容源自《崩坏：星穹铁道》。
+  · 牌组中的光锥名称、命途与光锥故事等游戏文本，来自 Mar-7th/StarRailRes
+    的 light_cones.json / paths.json，内容源自《崩坏：星穹铁道》。
+    自 1.0.1 起，牌义只保留光锥故事，不再包含技能（叠影 1 阶）与
+    战斗数值等游戏机制文本；1.0.0 及更早的旧版本包保留当时内容
+    （曾使用 light_cone_ranks.json）。
   · 牌面原图为《崩坏：星穹铁道》的光锥图片，整理自 StarRailRes 的
     图片数据；本项目裁掉原图白边，保存为 540×810 WebP（faces/*.webp）。
   · 上述游戏文本与牌面图片来自 GitHub 项目 Mar-7th/StarRailRes：

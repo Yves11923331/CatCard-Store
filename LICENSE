@@ -8,7 +8,7 @@ Copyright (c) 2026 CatCard contributors
 本许可证不适用于以下内容，也不对其授予任何权利：
   · decks/、packs/、covers/ 中的牌组数据、牌面与牌背图片、封面，以及
     其中使用的任何第三方素材；
-  · 第三方游戏角色、命途符号、光锥名称与牌面图片、技能与故事文本、
+  · 第三方游戏角色、命途符号、光锥名称与牌面图片、牌组文本、
     图案、世界观元素等，其权利归米哈游（miHoYo）等各自原权利人所有；
   · 各牌组目录下 RIGHTS.md、NOTICE 或 meta.json 中另行声明的内容。
 含第三方素材的牌组（例如 decks/mingtu/、decks/lightcone*/）不适用
