@@ -1,0 +1,111 @@
+{
+  "format": 1,
+  "updatedAt": "2026-12-16",
+  "store": "猫卡牌组商店",
+  "decks": [
+    {
+      "id": "lightcone3",
+      "name": "光锥 · 三星",
+      "version": "1.0.0",
+      "author": "猫卡",
+      "summary": "《崩坏：星穹铁道》三星光锥 25 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途、技能（叠影 1 阶）与故事来自 StarRailRes 数据。",
+      "tags": [
+        "同人",
+        "星穹铁道",
+        "光锥",
+        "三星"
+      ],
+      "cardCount": 25,
+      "size": 2229330,
+      "sha256": "f6c132cf69411c53fdce26a301ee6e64cea77d1022666a08f2a0d39ecf2cdd8f",
+      "cover": "covers/lightcone3.jpg",
+      "pack": "packs/lightcone3/1.0.0.zip",
+      "minAppVersion": "3.0.5",
+      "license": "个人非商业同人二创；游戏素材与文本权利归米哈游（HoYoverse）所有；数据来源 Mar-7th/StarRailRes（AGPL-3.0）",
+      "attribution": "光锥插画、光锥名称、命途名称、技能与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
+    },
+    {
+      "id": "lightcone5",
+      "name": "光锥 · 五星",
+      "version": "1.0.0",
+      "author": "猫卡",
+      "summary": "《崩坏：星穹铁道》五星光锥 73 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途、技能（叠影 1 阶）与故事来自 StarRailRes 数据。",
+      "tags": [
+        "同人",
+        "星穹铁道",
+        "光锥",
+        "五星"
+      ],
+      "cardCount": 73,
+      "size": 5079110,
+      "sha256": "dadd9608be4bd34242fc2e5b3cbe63979818f1a4dd9b1bade9a7db6e7383f7fe",
+      "cover": "covers/lightcone5.jpg",
+      "pack": "packs/lightcone5/1.0.0.zip",
+      "minAppVersion": "3.0.5",
+      "license": "个人非商业同人二创；游戏素材与文本权利归米哈游（HoYoverse）所有；数据来源 Mar-7th/StarRailRes（AGPL-3.0）",
+      "attribution": "光锥插画、光锥名称、命途名称、技能与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
+    },
+    {
+      "id": "lightcone",
+      "name": "光锥 · 全部",
+      "version": "1.0.0",
+      "author": "猫卡",
+      "summary": "《崩坏：星穹铁道》全部光锥 172 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途、技能（叠影 1 阶）与故事来自 StarRailRes 数据。",
+      "tags": [
+        "同人",
+        "星穹铁道",
+        "光锥",
+        "全部"
+      ],
+      "cardCount": 172,
+      "size": 11831938,
+      "sha256": "ca8a58876f8fdb58c6e47a203f1c5ed2cc85ca268bd50431b3d76a8e45c70b89",
+      "cover": "covers/lightcone.jpg",
+      "pack": "packs/lightcone/1.0.0.zip",
+      "minAppVersion": "3.0.5",
+      "license": "个人非商业同人二创；游戏素材与文本权利归米哈游（HoYoverse）所有；数据来源 Mar-7th/StarRailRes（AGPL-3.0）",
+      "attribution": "光锥插画、光锥名称、命途名称、技能与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
+    },
+    {
+      "id": "lightcone4",
+      "name": "光锥 · 四星",
+      "version": "1.0.0",
+      "author": "猫卡",
+      "summary": "《崩坏：星穹铁道》四星光锥 74 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途、技能（叠影 1 阶）与故事来自 StarRailRes 数据。",
+      "tags": [
+        "同人",
+        "星穹铁道",
+        "光锥",
+        "四星"
+      ],
+      "cardCount": 74,
+      "size": 4818071,
+      "sha256": "45dc59a4d7689036cd16d1082c33e8b04a9e566d2db7650d901285881421e594",
+      "cover": "covers/lightcone4.jpg",
+      "pack": "packs/lightcone4/1.0.0.zip",
+      "minAppVersion": "3.0.5",
+      "license": "个人非商业同人二创；游戏素材与文本权利归米哈游（HoYoverse）所有；数据来源 Mar-7th/StarRailRes（AGPL-3.0）",
+      "attribution": "光锥插画、光锥名称、命途名称、技能与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。"
+    },
+    {
+      "id": "mingtu",
+      "name": "命途牌组",
+      "version": "1.0.0",
+      "author": "猫卡",
+      "summary": "《崩坏：星穹铁道》十八条命途，卷首一张空白说明牌，每条命途 Ⅰ–Ⅳ 四张，共 73 张。",
+      "tags": [
+        "同人",
+        "星穹铁道",
+        "命途"
+      ],
+      "cardCount": 73,
+      "size": 791863,
+      "sha256": "5c4c10b26c6f2b2cfc667d8bcdc9424f3815effe7788d2c80be378eb1d395d57",
+      "cover": "covers/mingtu.jpg",
+      "pack": "packs/mingtu/1.0.0.zip",
+      "minAppVersion": "3.0.5",
+      "license": "个人非商业同人二创；游戏素材权利归米哈游（HoYoverse）所有",
+      "attribution": "牌面符号来自《崩坏：星穹铁道》的命途素材，其中「纯美」为本项目重绘二创；牌背使用该作角色「三月七」的形象（重绘）。本项目与米哈游无关联、未获授权，如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "lightcone3",
+  "version": "1.0.0",
+  "author": "猫卡",
+  "tags": [
+    "同人",
+    "星穹铁道",
+    "光锥",
+    "三星"
+  ],
+  "summary": "《崩坏：星穹铁道》三星光锥 25 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途、技能（叠影 1 阶）与故事来自 StarRailRes 数据。",
+  "cover": "covers/lightcone3.jpg",
+  "license": "个人非商业同人二创；游戏素材与文本权利归米哈游（HoYoverse）所有；数据来源 Mar-7th/StarRailRes（AGPL-3.0）",
+  "attribution": "光锥插画、光锥名称、命途名称、技能与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并缩放为 540×810 WebP，隐藏牌名与关键词，牌背为本项目原创 SVG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。",
+  "minAppVersion": "3.0.5"
+}

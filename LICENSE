@@ -1,0 +1,34 @@
+MIT License
+
+Copyright (c) 2026 CatCard contributors
+
+适用范围说明
+本许可证仅适用于本仓库中由 CatCard 项目作者自行编写并有权许可的代码与
+脚本（目前主要包括 tools/ 下的构建脚本，以及后续新增的自有代码）。
+本许可证不适用于以下内容，也不对其授予任何权利：
+  · decks/、packs/、covers/ 中的牌组数据、牌面与牌背图片、封面，以及
+    其中使用的任何第三方素材；
+  · 第三方游戏角色、命途符号、光锥名称与牌面图片、技能与故事文本、
+    图案、世界观元素等，其权利归米哈游（miHoYo）等各自原权利人所有；
+  · 各牌组目录下 RIGHTS.md、NOTICE 或 meta.json 中另行声明的内容。
+含第三方素材的牌组（例如 decks/mingtu/、decks/lightcone*/）不适用
+MIT License，使用须遵守该牌组的 RIGHTS.md 与本仓库根目录 NOTICE，
+且不得用于商业用途。
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
