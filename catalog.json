@@ -114,8 +114,8 @@
     },
     {
       "id": "ziwei28",
-      "name": "紫微斗数 · 星曜牌",
-      "version": "1.1.0",
+      "name": "紫薇星曜",
+      "version": "1.1.1",
       "author": "猫卡",
       "summary": "紫微斗数十四主星、六吉、六煞与禄存天马，共 28 张。纯字牌面，无图；每张牌义自足，不设说明页。",
       "tags": [
@@ -126,10 +126,10 @@
       ],
       "order": 60,
       "cardCount": 28,
-      "size": 56029,
-      "sha256": "ba5e5b939d9279d7e132b51988bffa06b96d09e6540c59b5f386dbfe3234f99c",
+      "size": 59450,
+      "sha256": "de67825df055e1e73997a913159451b98ae61eb7ec06daafbdad287cac14636e",
       "cover": "covers/ziwei28.jpg",
-      "pack": "packs/ziwei28/1.1.0.zip",
+      "pack": "packs/ziwei28/1.1.1.zip",
       "minAppVersion": "3.0.5",
       "license": "牌义与文字排版为原创；除另有书面许可外，仅供个人非商业使用。",
       "attribution": "牌义由本项目以现代语言重新整理，依据传统十四主星、六吉六煞、禄存与天马的通行星性。牌面、牌背与封面均为文字排版，无第三方图像、图标或文本。"

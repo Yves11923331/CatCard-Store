@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "keywordSeparator": " · ",
   "keywordCount": 2,
   "syncCards": true,
@@ -148,5 +148,8 @@
       "迁移",
       "奔波"
     ]
+  },
+  "deck": {
+    "name": "紫薇星曜"
   }
 }

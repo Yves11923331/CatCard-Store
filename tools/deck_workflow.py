@@ -10,6 +10,7 @@
 预设 JSON（默认 tools/deck_workflows/<id>.json）：
 {
   "version": "1.1.0",                    # 可选，写入 meta.json
+  "deck": {"name": "新牌组名"},           # 可选，改牌组顶层字段（不含 key/cards/cardStyle）
   "keywords": {"紫微": ["帝座", "统筹", "孤高"], ...},
   "keywordCount": 2,                     # 可选，每张卡取前 N 个关键词
   "keywordSeparator": " · ",
@@ -81,6 +82,13 @@ def main():
     deck = load_json(deck_path)
     meta = load_json(meta_path)
     preset = load_json(preset_path)
+    deck_over = preset.get('deck') or {}
+    if not isinstance(deck_over, dict):
+        fail('deck 必须是对象')
+    for key, value in deck_over.items():
+        if key in ('key', 'cards', 'cardStyle'):
+            fail('deck 不允许覆盖：' + key)
+        deck[key] = value
     cards = deck.get('cards') or []
     names = {c.get('name') for c in cards}
     keyword_map = preset.get('keywords') or {}
@@ -136,6 +144,7 @@ def main():
         meta['version'] = str(version)
 
     print('牌组：%s · %d 张' % (args.deck, len(cards)))
+    print('牌名：%s' % deck.get('name', ''))
     print('关键词：%s 个 · 已改 %d 张' % (count if count is not None else '原样', changed))
     if style:
         print('牌面参数：' + '、'.join('%s=%r' % (k, v) for k, v in style.items()))
