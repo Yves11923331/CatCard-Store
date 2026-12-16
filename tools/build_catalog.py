@@ -155,6 +155,14 @@ def main():
         if meta.get('id') != deck.get('key'):
             raise SystemExit('%s: meta.id 与 deck.key 不一致' % name)
         version = str(meta.get('version') or '1.0.0')
+        order = meta.get('order')
+        if order is None:
+            order = 999999
+        else:
+            try:
+                order = int(order)
+            except (TypeError, ValueError):
+                raise SystemExit('%s: meta.order 必须是整数' % name)
         out_path = os.path.join(PACKS, meta['id'], version + '.zip')
         updated_at = meta.get('updatedAt')
         if updated_at and re.match(r'^\d{4}-\d{2}-\d{2}', str(updated_at)):
@@ -179,6 +187,7 @@ def main():
             'author': meta.get('author') or '猫卡',
             'summary': meta.get('summary') or '',
             'tags': meta.get('tags') or [],
+            'order': order,
             'cardCount': card_count,
             'size': os.path.getsize(out_path),
             'sha256': sha256(out_path),
@@ -213,7 +222,8 @@ def main():
         'format': 1,
         'updatedAt': catalog_date,
         'store': '猫卡牌组商店',
-        'decks': sorted(decks_out, key=lambda x: x['name']),
+        # ★ 2026-12-16：按 meta.order 显式排序，不再按中文名（「三星/五星/全部/四星」会被排乱）。
+        'decks': sorted(decks_out, key=lambda x: (x.get('order', 999999), x['id'])),
     }
     text = json.dumps(catalog, ensure_ascii=False, indent=2) + '\n'
     if check:
