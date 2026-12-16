@@ -24,6 +24,8 @@ RIGHTS.md 与本文件、仓库根目录 LICENSE 共同适用；同一内容在�
   · packs/    由 decks/ 源数据构建的下载包（zip），包内含 manifest.json
               与 images/ 中的图片，供 App 商店下载安装。
   · covers/   商店中展示的牌组封面。
+  · decks-preview.jpg 为光锥插画的排版展示，适用第三节，不在 MIT 范围内。
+  · AGPL-3.0.txt 为 StarRailRes（03907e79）随附的上游许可全文。
   · tools/    构建脚本（如生成下载包与 catalog.json 的脚本）。
   · catalog.json  商店索引，列出可下载牌组及其作者、许可与署名信息。
   · LICENSE   本仓库代码/脚本的 MIT 许可（不覆盖牌组与第三方素材）。

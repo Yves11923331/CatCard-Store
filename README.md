@@ -1,90 +1,60 @@
-# 猫卡牌组商店 · CatCard-Store
+![猫卡牌组商店 · 从光锥的故事，到命途的符号](decks-preview.jpg)
 
-猫卡 App 的独立牌组商店。App 牌库页的「✦ 商店」按钮（居中独立卡片弹窗）从这里读取 `catalog.json`，
-按需下载牌组 ZIP，校验 SHA-256 后保存到本机；下载完成后离线可用。
+<div align="center">
 
-> **后续 AI / 维护者先读**：[光锥名录](光锥名录.md) 记录已经做好的光锥编号；[光锥制作与更新说明](光锥制作与更新说明.md) 记录上游来源、牌义/牌面加工规则、更新步骤和常见坑。先查名录，避免重复制作和摸索。
+**[下载猫卡](https://github.com/Yves11923331/CatCard/releases/latest)　·　[网页版](https://yves11923331.github.io/CatCard/)　·　[查光锥名录](光锥名录.md)　·　[权利声明](NOTICE)**
 
-> **第三方素材声明**：本仓库包含《崩坏：星穹铁道》相关的个人非商业同人二创
-> （命途牌组、光锥牌组）。这些素材不属于 MIT 许可范围，权利归米哈游及原权利人所有。
-> 完整条款见 [NOTICE](NOTICE)、[decks/mingtu/RIGHTS.md](decks/mingtu/RIGHTS.md) 与各光锥牌组的 `decks/lightcone*/RIGHTS.md`。
-> 本项目与米哈游无关联、未获授权；如有侵权请联系 **yi1091080191@gmail.com**
-> 或在仓库开 Issue，确认后会下架相关牌组并移除对应源文件、下载包和封面。
+</div>
 
-## 商店地址
+# 猫卡牌组商店 · CatCard Store
 
-- 目录：<https://yves11923331.github.io/CatCard-Store/catalog.json>
-- 当前牌组：光锥牌组四套（全部 172 / 三星 25 / 四星 74 / 五星 73），均为 **1.2.0**（2026-12-16 牌义只保留光锥故事，移除技能与数值文本；牌面与牌背沿用 1.1.0 高清：光锥原生约 818×1228、WebP q85，牌背 1080×1620）；命途牌组（mingtu）73 张，版本 **1.1.1**（高清牌面与牌背：15 张依 512×512 命途图标源重建为 1080×1620，不朽/纯美/终末 3 张由 AI 图像工具按原构图高清重绘为 1080×1620，牌背 1080×1620）；紫薇星曜（ziwei28）28 张纯字牌，版本 1.1.1
+在猫卡占卜桌点 **☰ → 商店**，展开一副牌，读完简介和来源后点 **免费下载并安装**。回到牌库就能看见它，往后断网也可以抽。无需注册或付款。
 
-## 仓库结构
+> **非官方同人项目**　横幅、封面与牌组中涉及《崩坏：星穹铁道》的图像、角色、名称、符号及故事文本，权利归米哈游及各自原权利人。项目与米哈游无关联，未获官方授权或背书，仅供个人非商业交流。详见 [NOTICE](NOTICE)。
 
-```
-decks/<id>/         牌组源数据（不直接供 App 下载）
-  deck.json         内置格式的牌组数据（图片引用 assets/deckimg/<id>/<file>）
-  meta.json         商店信息：version/order/author/tags/summary/cover/license/attribution/minAppVersion
-  faces/            牌面图；_back.jpg 为牌背图
-  RIGHTS.md         该牌组的权利与素材声明（第三方素材必须提供）
-packs/<id>/<ver>.zip  App 下载的导出格式牌组包
-  manifest.json     kind=moka-deck-v1；图片改为 images/ 内的相对路径
-  images/           牌面与牌背图
-  NOTICE / RIGHTS.md  随包附带的版权声明
-covers/<id>.jpg     商店卡片封面（480×720）
-catalog.json        商店清单（由脚本生成，不手改）
-tools/build_catalog.py  生成下载包与清单
-光锥名录.md          已有光锥的编号、牌名、命途与所属牌组
-光锥制作与更新说明.md  后续制作/更新光锥的操作说明
-```
+## 怎么选
 
-## 添加或更新一副牌组
+| [光锥 · 全部](decks/lightcone/RIGHTS.md) | [命途牌组](decks/mingtu/RIGHTS.md) | [紫薇星曜](decks/ziwei28/RIGHTS.md) |
+|:---:|:---:|:---:|
+| <img src="covers/lightcone.jpg" width="160" alt="光锥合集封面"> | <img src="covers/mingtu.jpg" width="160" alt="命途封面"> | <img src="covers/ziwei28.jpg" width="160" alt="紫薇星曜封面"> |
+| **172 张** · 25.7 MiB | **73 张** · 1.9 MiB | **28 张** · 58 KiB |
+| 先看满版插画，再读故事 | 从十八条命途抽一个符号 | 纯文字，读传统星曜的含义 |
 
-1. 在 `decks/<id>/` 放入 `deck.json`、`meta.json`、`faces/` 和 `RIGHTS.md`。
-   - `meta.json` 的 `id` 必须等于 `deck.json` 的 `key`；
-   - `meta.json` 必须填写 `author`、`license`、`attribution`、`version`、`order`、`cover`、`summary`、`tags`、`minAppVersion`；
-   - `order` 是商店里的展示顺序（整数，小的在前；相同则按 id 排）；不填写会排到最后；
-   - 第三方素材必须如实说明来源、权利人、是否获得授权、是否为重绘/AI 辅助，并保留下架联系方式；
-   - 牌面图放 `decks/<id>/faces/`，牌背图命名 `_back.jpg`（或 `.png` / `.webp`）。
-2. 封面放 `covers/<id>.jpg`（2:3，建议 480×720 或更大）。
-3. 运行：
+### 光锥 · 读一段故事
 
-   ```sh
-   python3 tools/build_catalog.py          # 生成 packs/<id>/<version>.zip 与 catalog.json
-   python3 tools/build_catalog.py --check  # 校验包与清单一致
-   python3 tools/build_catalog.py --only lightcone,lightcone3,lightcone4,lightcone5  # 只重打指定牌组
-   ```
+翻开牌时，画面不叠牌名和关键词。再点一下才会看到光锥名称、所属命途和故事。想找某一张？在 [光锥名录](光锥名录.md) 中按名字或编号搜索。
 
-   光锥四套共用根 `NOTICE`；只更新光锥时用 `--only` 只重打四套，避免连带重打 `mingtu`。完整步骤见 [光锥制作与更新说明](光锥制作与更新说明.md)。
+**装了「全部」就不用再装分包。** 下面三副是同一批牌按星级拆开，适合只想抽某个星级或先试小包的人。各包独立安装，不会自动去重。
 
-4. 提交改动并推送到 GitHub；Pages 会自动发布新清单。App 商店点「刷新」即可看到。
-5. 修改已有牌组时必须递增 `version`，并保留旧版本 ZIP。App 3.0.6+ 会在打开商店时显示可更新：未改过的牌组原地更新，本机改过的另存副本并保留旧牌组。
+| [三星 · 25 张](decks/lightcone3/RIGHTS.md) | [四星 · 74 张](decks/lightcone4/RIGHTS.md) | [五星 · 73 张](decks/lightcone5/RIGHTS.md) |
+|:---:|:---:|:---:|
+| <img src="covers/lightcone3.jpg" width="128" alt="三星光锥"> | <img src="covers/lightcone4.jpg" width="128" alt="四星光锥"> | <img src="covers/lightcone5.jpg" width="128" alt="五星光锥"> |
+| 5.3 MiB | 9.9 MiB | 11.0 MiB |
 
-单包大小限制 **40 MiB**（App 3.0.6+ 上限；3.0.5 仍是 20 MiB）。注意 3.0.5 读到任一超过 20 MiB 的条目会拒绝**整份** catalog（商店打不开）：当前 `lightcone`（全部）1.2.0 约 25.7 MiB，旧 App 请升级到 3.0.7（3.0.6 未发布）。超过上限时先压缩图片或拆分牌组。
-牌组卡数上限 500 张。
+四套光锥当前为 **1.2.0**，牌义只保留故事，不列战斗技能和数值。数量指本仓库收录版本，和游戏后续更新可能不同。
 
-## App 内更新规则（3.0.6+）
+### 命途和星曜 · 换一种读法
 
-- App 安装牌组时记录 `storeId / storeVersion / storeHash`；`storeHash` 是整副牌内容（名称、牌背、开关、卡片内容/样式/图）的指纹，不含卡 id。
-- **任何内容变化都必须递增 `version`**（牌面、牌背、文字、样式、牌组包结构）；四套光锥建议同步升版。只换包不升版本，手机看不到更新。
-- 未改过 → 原地更新（保留本机牌组 id 与上桌状态）；本机改过 → 不覆盖，另存新版副本并保留旧牌组；同版本再次安装 → 只另存。
-- 3.0.5 及更早安装的同名牌组没有 `storeId`，商店显示“旧版”，不会自动接管；重新安装一次后才进入更新托管。
-- 商店不轮询、不在后台自动更新；只有用户打开商店并点按钮时才联网。3.0.5 仍使用 20 MiB 上限，且会因 `lightcone` 1.2.0（约 25.7 MiB）而整份 catalog 校验失败，请升级到 3.0.7（3.0.6 未发布）。
+**命途 1.1.1** 由一张卷首说明牌和十八条命途组成，每条四张（Ⅰ 至 Ⅳ）。**紫薇星曜 1.1.1** 把紫微斗数十四主星、六吉、六煞和禄存、天马做成纯字牌，不含游戏插画。
 
-## 下架与删除
+## 安装后还能改吗？
 
-1. 在 `catalog.json` 源（`decks/<id>/`）中移除该牌组目录或将其从清单移除；
-2. 同时删除对应的 `packs/<id>/`、`covers/<id>.jpg`（避免旧链接继续可下载）；
-3. 重新生成并提交，Pages 更新后 App 刷新列表即可。
+可以。试着给喜欢的牌加一句自己的解读，再从牌组页导出备份。下次进入商店，点右上角 **刷新** 看有没有新版。
 
-用户已经安装到本机的牌组不会被远程删除；App 商店不提供远程卸载。
+| 你的本机牌组 | 选择安装或更新后 |
+|---|---|
+| 没改过，有新版 | 原地更新，保留牌库位置和上桌状态 |
+| 改过牌义、图或样式 | 新版另存一副，旧牌和你的修改都留着 |
+| 同版本再装，或只有名字相同 | 新增副本，不替换已有牌组 |
+| 下载期间又改了原牌 | 3.1.0 会在覆盖前重新核对；发现冲突时停止，回到商店可另存 |
 
-## 安全约定
+**旧版打不开商店？** 3.0.5 的 20 MiB 限制会拦下包含完整光锥包的清单。请先 [升级猫卡](https://github.com/Yves11923331/CatCard/releases/latest)，不要先卸载。3.1.0 支持查看下载进度，校验异常或引用图片缺失时会停止安装。商店不会自动更新或远程卸载本机牌组。
 
-- App 只允许从 `https://yves11923331.github.io/CatCard-Store/` 下载；
-- 下载后校验大小与 SHA-256，校验失败不会安装；
-- 牌组包只接受 `manifest.json` + `images/`；拒绝路径穿越、未知格式和超限文件；
-- 不执行牌组包内的脚本；牌组文本在界面中做 HTML 转义。
+## 来源、许可与联系
 
-## 许可
+- **光锥**：索引与图文来源见 [Mar-7th/StarRailRes · 03907e79](https://github.com/Mar-7th/StarRailRes/tree/03907e79) 和 [上游许可全文](AGPL-3.0.txt)。上游项目的 AGPL-3.0 不代表游戏权利人对二创的授权。图片裁切、编码和故事文本的整理方式见 [光锥说明](decks/lightcone/RIGHTS.md)。
+- **命途**：含命途图标、重绘的三月七牌背和 AI 辅助重绘的部分牌面，见 [来源说明](decks/mingtu/RIGHTS.md)。**紫薇星曜**的文字和排版另见 [使用条件](decks/ziwei28/RIGHTS.md)。
+- [MIT](LICENSE) 只覆盖本仓库自编脚本，不覆盖牌组、封面、横幅图像、牌包或第三方素材。每副牌的权利说明已链接在上表，下载包也附有 `NOTICE` 和 `RIGHTS.md`。
+- 署名有误或需要下架，请 [邮件联系](mailto:yi1091080191@gmail.com) 或 [提交 Issue](https://github.com/Yves11923331/CatCard-Store/issues)，附上牌组名与具体卡名即可。确认后会处理相关源文件、封面、展示图与下载包。
 
-- 本仓库自行编写的脚本（`tools/`）采用 [LICENSE](LICENSE) 中的 MIT 许可；
-- `decks/`、`packs/`、`covers/` 中的牌组内容与图片不适用 MIT；第三方素材按
-  [NOTICE](NOTICE) 与各牌组 `RIGHTS.md` 的条款使用，未经授权不得商用。
+[上架与维护](维护指南.md) · [光锥制作与更新](光锥制作与更新说明.md) · [应用读取的清单](https://yves11923331.github.io/CatCard-Store/catalog.json) · [猫卡源码](https://github.com/Yves11923331/CatCard)
