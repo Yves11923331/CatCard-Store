@@ -14,7 +14,7 @@
   },
   "backEdge": false,
   "faceEdge": false,
-  "note": "《崩坏：星穹铁道》十八条命途。卷首一张空白说明牌，随后每条命途 Ⅰ–Ⅳ 四张，共 73 张。牌面图为黑白命途符号，纯美为手绘镜子徽记。",
+  "note": "《崩坏：星穹铁道》十八条命途。卷首一张空白说明牌，随后每条命途 Ⅰ–Ⅳ 四张，共 73 张。牌面图为黑白命途符号（2026-12-16 起均为 1080×1620，其中不朽、纯美、终末为 AI 辅助高清重绘）；纯美原为本项目手绘的同人徽记。",
   "cardStyle": {
     "nameVy": 14,
     "nameH": "c",
@@ -54,7 +54,7 @@
       "faceText": "",
       "meaning": "《崩坏：星穹铁道》· 命途牌组\n\n十八条命途，每条四张，以罗马数字 Ⅰ—Ⅳ 标级。数字越大，践行越深。\n\n□阶段\n-Ⅰ- 起始阶段；核心要素或内驱力形成；\n\n-Ⅱ- 成型阶段；系统或体系的大致完成；\n\n-Ⅲ- 鼎盛阶段；对更细致的内容进行探讨；自反性的初始；\n\n-Ⅳ- 挑战阶段；自反性的发展与具体展开；命途走向极端；\n\n□读牌\n\n-1- 同谐（共同体）+毁灭（破坏），共同体遭到破坏。合作婚恋皆不宜。\n\n-2- 同谐Ⅰ团体合作的初形成；同谐Ⅳ同质化，抹煞差异性。\n\n-3- 命途≠思想或意识形态，它强调存在者的践行。但可以反映意识形态。\n\n□本牌（“空白牌”）\n作为空泛能指使用。你可以规定它的含义，或是在占卜时凭借感觉赋予它临时含义。\n\n□素材\n牌面使用米哈游《崩坏：星穹铁道》的「命途」符号素材（其中「纯美」一张为本项目重绘的二创）；牌背使用该作角色「三月七」的人物形象（重绘）。以上均为个人非商业二创，本项目与米哈游无关联、未获授权，如有侵权请联系 yi1091080191@gmail.com 删除。",
       "color": 4,
-      "image": "assets/deckimg/mingtu/00-blank.jpg",
+      "image": "assets/deckimg/mingtu/00-blank.webp",
       "nameOn": false
     },
     {
@@ -65,7 +65,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/01.jpg"
+      "image": "assets/deckimg/mingtu/01.webp"
     },
     {
       "name": "开拓",
@@ -75,7 +75,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/01.jpg"
+      "image": "assets/deckimg/mingtu/01.webp"
     },
     {
       "name": "开拓",
@@ -85,7 +85,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/01.jpg"
+      "image": "assets/deckimg/mingtu/01.webp"
     },
     {
       "name": "开拓",
@@ -95,7 +95,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/01.jpg"
+      "image": "assets/deckimg/mingtu/01.webp"
     },
     {
       "name": "存护",
@@ -105,7 +105,7 @@
       "faceText": "",
       "meaning": "",
       "color": 2,
-      "image": "assets/deckimg/mingtu/02.jpg"
+      "image": "assets/deckimg/mingtu/02.webp"
     },
     {
       "name": "存护",
@@ -115,7 +115,7 @@
       "faceText": "",
       "meaning": "",
       "color": 2,
-      "image": "assets/deckimg/mingtu/02.jpg"
+      "image": "assets/deckimg/mingtu/02.webp"
     },
     {
       "name": "存护",
@@ -125,7 +125,7 @@
       "faceText": "",
       "meaning": "",
       "color": 2,
-      "image": "assets/deckimg/mingtu/02.jpg"
+      "image": "assets/deckimg/mingtu/02.webp"
     },
     {
       "name": "存护",
@@ -135,7 +135,7 @@
       "faceText": "",
       "meaning": "",
       "color": 2,
-      "image": "assets/deckimg/mingtu/02.jpg"
+      "image": "assets/deckimg/mingtu/02.webp"
     },
     {
       "name": "巡猎",
@@ -145,7 +145,7 @@
       "faceText": "",
       "meaning": "",
       "color": 3,
-      "image": "assets/deckimg/mingtu/03.jpg"
+      "image": "assets/deckimg/mingtu/03.webp"
     },
     {
       "name": "巡猎",
@@ -155,7 +155,7 @@
       "faceText": "",
       "meaning": "",
       "color": 3,
-      "image": "assets/deckimg/mingtu/03.jpg"
+      "image": "assets/deckimg/mingtu/03.webp"
     },
     {
       "name": "巡猎",
@@ -165,7 +165,7 @@
       "faceText": "",
       "meaning": "",
       "color": 3,
-      "image": "assets/deckimg/mingtu/03.jpg"
+      "image": "assets/deckimg/mingtu/03.webp"
     },
     {
       "name": "巡猎",
@@ -175,7 +175,7 @@
       "faceText": "",
       "meaning": "",
       "color": 3,
-      "image": "assets/deckimg/mingtu/03.jpg"
+      "image": "assets/deckimg/mingtu/03.webp"
     },
     {
       "name": "毁灭",
@@ -185,7 +185,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/04.jpg"
+      "image": "assets/deckimg/mingtu/04.webp"
     },
     {
       "name": "毁灭",
@@ -195,7 +195,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/04.jpg"
+      "image": "assets/deckimg/mingtu/04.webp"
     },
     {
       "name": "毁灭",
@@ -205,7 +205,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/04.jpg"
+      "image": "assets/deckimg/mingtu/04.webp"
     },
     {
       "name": "毁灭",
@@ -215,7 +215,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/04.jpg"
+      "image": "assets/deckimg/mingtu/04.webp"
     },
     {
       "name": "丰饶",
@@ -225,7 +225,7 @@
       "faceText": "",
       "meaning": "",
       "color": 4,
-      "image": "assets/deckimg/mingtu/05.jpg"
+      "image": "assets/deckimg/mingtu/05.webp"
     },
     {
       "name": "丰饶",
@@ -235,7 +235,7 @@
       "faceText": "",
       "meaning": "",
       "color": 4,
-      "image": "assets/deckimg/mingtu/05.jpg"
+      "image": "assets/deckimg/mingtu/05.webp"
     },
     {
       "name": "丰饶",
@@ -245,7 +245,7 @@
       "faceText": "",
       "meaning": "",
       "color": 4,
-      "image": "assets/deckimg/mingtu/05.jpg"
+      "image": "assets/deckimg/mingtu/05.webp"
     },
     {
       "name": "丰饶",
@@ -255,7 +255,7 @@
       "faceText": "",
       "meaning": "",
       "color": 4,
-      "image": "assets/deckimg/mingtu/05.jpg"
+      "image": "assets/deckimg/mingtu/05.webp"
     },
     {
       "name": "智识",
@@ -265,7 +265,7 @@
       "faceText": "",
       "meaning": "",
       "color": 5,
-      "image": "assets/deckimg/mingtu/06.jpg"
+      "image": "assets/deckimg/mingtu/06.webp"
     },
     {
       "name": "智识",
@@ -275,7 +275,7 @@
       "faceText": "",
       "meaning": "",
       "color": 5,
-      "image": "assets/deckimg/mingtu/06.jpg"
+      "image": "assets/deckimg/mingtu/06.webp"
     },
     {
       "name": "智识",
@@ -285,7 +285,7 @@
       "faceText": "",
       "meaning": "",
       "color": 5,
-      "image": "assets/deckimg/mingtu/06.jpg"
+      "image": "assets/deckimg/mingtu/06.webp"
     },
     {
       "name": "智识",
@@ -295,7 +295,7 @@
       "faceText": "",
       "meaning": "",
       "color": 5,
-      "image": "assets/deckimg/mingtu/06.jpg"
+      "image": "assets/deckimg/mingtu/06.webp"
     },
     {
       "name": "虚无",
@@ -305,7 +305,7 @@
       "faceText": "",
       "meaning": "",
       "color": 6,
-      "image": "assets/deckimg/mingtu/07.jpg"
+      "image": "assets/deckimg/mingtu/07.webp"
     },
     {
       "name": "虚无",
@@ -315,7 +315,7 @@
       "faceText": "",
       "meaning": "",
       "color": 6,
-      "image": "assets/deckimg/mingtu/07.jpg"
+      "image": "assets/deckimg/mingtu/07.webp"
     },
     {
       "name": "虚无",
@@ -325,7 +325,7 @@
       "faceText": "",
       "meaning": "",
       "color": 6,
-      "image": "assets/deckimg/mingtu/07.jpg"
+      "image": "assets/deckimg/mingtu/07.webp"
     },
     {
       "name": "虚无",
@@ -335,7 +335,7 @@
       "faceText": "",
       "meaning": "",
       "color": 6,
-      "image": "assets/deckimg/mingtu/07.jpg"
+      "image": "assets/deckimg/mingtu/07.webp"
     },
     {
       "name": "同谐",
@@ -345,7 +345,7 @@
       "faceText": "",
       "meaning": "",
       "color": 7,
-      "image": "assets/deckimg/mingtu/08.jpg"
+      "image": "assets/deckimg/mingtu/08.webp"
     },
     {
       "name": "同谐",
@@ -355,7 +355,7 @@
       "faceText": "",
       "meaning": "",
       "color": 7,
-      "image": "assets/deckimg/mingtu/08.jpg"
+      "image": "assets/deckimg/mingtu/08.webp"
     },
     {
       "name": "同谐",
@@ -365,7 +365,7 @@
       "faceText": "",
       "meaning": "",
       "color": 7,
-      "image": "assets/deckimg/mingtu/08.jpg"
+      "image": "assets/deckimg/mingtu/08.webp"
     },
     {
       "name": "同谐",
@@ -375,7 +375,7 @@
       "faceText": "",
       "meaning": "",
       "color": 7,
-      "image": "assets/deckimg/mingtu/08.jpg"
+      "image": "assets/deckimg/mingtu/08.webp"
     },
     {
       "name": "记忆",
@@ -385,7 +385,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/09.jpg"
+      "image": "assets/deckimg/mingtu/09.webp"
     },
     {
       "name": "记忆",
@@ -395,7 +395,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/09.jpg"
+      "image": "assets/deckimg/mingtu/09.webp"
     },
     {
       "name": "记忆",
@@ -405,7 +405,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/09.jpg"
+      "image": "assets/deckimg/mingtu/09.webp"
     },
     {
       "name": "记忆",
@@ -415,7 +415,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/09.jpg"
+      "image": "assets/deckimg/mingtu/09.webp"
     },
     {
       "name": "欢愉",
@@ -425,7 +425,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/10.jpg"
+      "image": "assets/deckimg/mingtu/10.webp"
     },
     {
       "name": "欢愉",
@@ -435,7 +435,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/10.jpg"
+      "image": "assets/deckimg/mingtu/10.webp"
     },
     {
       "name": "欢愉",
@@ -445,7 +445,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/10.jpg"
+      "image": "assets/deckimg/mingtu/10.webp"
     },
     {
       "name": "欢愉",
@@ -455,7 +455,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/10.jpg"
+      "image": "assets/deckimg/mingtu/10.webp"
     },
     {
       "name": "繁育",
@@ -465,7 +465,7 @@
       "faceText": "",
       "meaning": "",
       "color": 2,
-      "image": "assets/deckimg/mingtu/11.jpg"
+      "image": "assets/deckimg/mingtu/11.webp"
     },
     {
       "name": "繁育",
@@ -475,7 +475,7 @@
       "faceText": "",
       "meaning": "",
       "color": 2,
-      "image": "assets/deckimg/mingtu/11.jpg"
+      "image": "assets/deckimg/mingtu/11.webp"
     },
     {
       "name": "繁育",
@@ -485,7 +485,7 @@
       "faceText": "",
       "meaning": "",
       "color": 2,
-      "image": "assets/deckimg/mingtu/11.jpg"
+      "image": "assets/deckimg/mingtu/11.webp"
     },
     {
       "name": "繁育",
@@ -495,7 +495,7 @@
       "faceText": "",
       "meaning": "",
       "color": 2,
-      "image": "assets/deckimg/mingtu/11.jpg"
+      "image": "assets/deckimg/mingtu/11.webp"
     },
     {
       "name": "秩序",
@@ -505,7 +505,7 @@
       "faceText": "",
       "meaning": "",
       "color": 3,
-      "image": "assets/deckimg/mingtu/12.jpg"
+      "image": "assets/deckimg/mingtu/12.webp"
     },
     {
       "name": "秩序",
@@ -515,7 +515,7 @@
       "faceText": "",
       "meaning": "",
       "color": 3,
-      "image": "assets/deckimg/mingtu/12.jpg"
+      "image": "assets/deckimg/mingtu/12.webp"
     },
     {
       "name": "秩序",
@@ -525,7 +525,7 @@
       "faceText": "",
       "meaning": "",
       "color": 3,
-      "image": "assets/deckimg/mingtu/12.jpg"
+      "image": "assets/deckimg/mingtu/12.webp"
     },
     {
       "name": "秩序",
@@ -535,7 +535,7 @@
       "faceText": "",
       "meaning": "",
       "color": 3,
-      "image": "assets/deckimg/mingtu/12.jpg"
+      "image": "assets/deckimg/mingtu/12.webp"
     },
     {
       "name": "神秘",
@@ -545,7 +545,7 @@
       "faceText": "",
       "meaning": "",
       "color": 4,
-      "image": "assets/deckimg/mingtu/13.jpg"
+      "image": "assets/deckimg/mingtu/13.webp"
     },
     {
       "name": "神秘",
@@ -555,7 +555,7 @@
       "faceText": "",
       "meaning": "",
       "color": 4,
-      "image": "assets/deckimg/mingtu/13.jpg"
+      "image": "assets/deckimg/mingtu/13.webp"
     },
     {
       "name": "神秘",
@@ -565,7 +565,7 @@
       "faceText": "",
       "meaning": "",
       "color": 4,
-      "image": "assets/deckimg/mingtu/13.jpg"
+      "image": "assets/deckimg/mingtu/13.webp"
     },
     {
       "name": "神秘",
@@ -575,7 +575,7 @@
       "faceText": "",
       "meaning": "",
       "color": 4,
-      "image": "assets/deckimg/mingtu/13.jpg"
+      "image": "assets/deckimg/mingtu/13.webp"
     },
     {
       "name": "贪饕",
@@ -585,7 +585,7 @@
       "faceText": "",
       "meaning": "",
       "color": 5,
-      "image": "assets/deckimg/mingtu/14.jpg"
+      "image": "assets/deckimg/mingtu/14.webp"
     },
     {
       "name": "贪饕",
@@ -595,7 +595,7 @@
       "faceText": "",
       "meaning": "",
       "color": 5,
-      "image": "assets/deckimg/mingtu/14.jpg"
+      "image": "assets/deckimg/mingtu/14.webp"
     },
     {
       "name": "贪饕",
@@ -605,7 +605,7 @@
       "faceText": "",
       "meaning": "",
       "color": 5,
-      "image": "assets/deckimg/mingtu/14.jpg"
+      "image": "assets/deckimg/mingtu/14.webp"
     },
     {
       "name": "贪饕",
@@ -615,7 +615,7 @@
       "faceText": "",
       "meaning": "",
       "color": 5,
-      "image": "assets/deckimg/mingtu/14.jpg"
+      "image": "assets/deckimg/mingtu/14.webp"
     },
     {
       "name": "均衡",
@@ -625,7 +625,7 @@
       "faceText": "",
       "meaning": "",
       "color": 6,
-      "image": "assets/deckimg/mingtu/15.jpg"
+      "image": "assets/deckimg/mingtu/15.webp"
     },
     {
       "name": "均衡",
@@ -635,7 +635,7 @@
       "faceText": "",
       "meaning": "",
       "color": 6,
-      "image": "assets/deckimg/mingtu/15.jpg"
+      "image": "assets/deckimg/mingtu/15.webp"
     },
     {
       "name": "均衡",
@@ -645,7 +645,7 @@
       "faceText": "",
       "meaning": "",
       "color": 6,
-      "image": "assets/deckimg/mingtu/15.jpg"
+      "image": "assets/deckimg/mingtu/15.webp"
     },
     {
       "name": "均衡",
@@ -655,7 +655,7 @@
       "faceText": "",
       "meaning": "",
       "color": 6,
-      "image": "assets/deckimg/mingtu/15.jpg"
+      "image": "assets/deckimg/mingtu/15.webp"
     },
     {
       "name": "不朽",
@@ -665,7 +665,7 @@
       "faceText": "",
       "meaning": "",
       "color": 7,
-      "image": "assets/deckimg/mingtu/16.jpg"
+      "image": "assets/deckimg/mingtu/16.webp"
     },
     {
       "name": "不朽",
@@ -675,7 +675,7 @@
       "faceText": "",
       "meaning": "",
       "color": 7,
-      "image": "assets/deckimg/mingtu/16.jpg"
+      "image": "assets/deckimg/mingtu/16.webp"
     },
     {
       "name": "不朽",
@@ -685,7 +685,7 @@
       "faceText": "",
       "meaning": "",
       "color": 7,
-      "image": "assets/deckimg/mingtu/16.jpg"
+      "image": "assets/deckimg/mingtu/16.webp"
     },
     {
       "name": "不朽",
@@ -695,7 +695,7 @@
       "faceText": "",
       "meaning": "",
       "color": 7,
-      "image": "assets/deckimg/mingtu/16.jpg"
+      "image": "assets/deckimg/mingtu/16.webp"
     },
     {
       "name": "纯美",
@@ -705,7 +705,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/17.jpg"
+      "image": "assets/deckimg/mingtu/17.webp"
     },
     {
       "name": "纯美",
@@ -715,7 +715,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/17.jpg"
+      "image": "assets/deckimg/mingtu/17.webp"
     },
     {
       "name": "纯美",
@@ -725,7 +725,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/17.jpg"
+      "image": "assets/deckimg/mingtu/17.webp"
     },
     {
       "name": "纯美",
@@ -735,7 +735,7 @@
       "faceText": "",
       "meaning": "",
       "color": 0,
-      "image": "assets/deckimg/mingtu/17.jpg"
+      "image": "assets/deckimg/mingtu/17.webp"
     },
     {
       "name": "终末",
@@ -745,7 +745,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/18.jpg"
+      "image": "assets/deckimg/mingtu/18.webp"
     },
     {
       "name": "终末",
@@ -755,7 +755,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/18.jpg"
+      "image": "assets/deckimg/mingtu/18.webp"
     },
     {
       "name": "终末",
@@ -765,7 +765,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/18.jpg"
+      "image": "assets/deckimg/mingtu/18.webp"
     },
     {
       "name": "终末",
@@ -775,7 +775,7 @@
       "faceText": "",
       "meaning": "",
       "color": 1,
-      "image": "assets/deckimg/mingtu/18.jpg"
+      "image": "assets/deckimg/mingtu/18.webp"
     }
   ]
 }

@@ -15,7 +15,7 @@
  "backEdge": false,
  "faceEdge": false,
  "useRev": true,
- "note": "《崩坏：星穹铁道》光锥 · 五星组，73 张。名称、命途与光锥故事来自 Mar-7th/StarRailRes 的 light_cones.json / paths.json。牌面裁掉原图白边，540×810 WebP；牌背原创；名牌与关键词不上牌面，正逆位开，纸边关。",
+ "note": "《崩坏：星穹铁道》光锥 · 五星组，73 张。名称、命途与光锥故事来自 Mar-7th/StarRailRes 的 light_cones.json / paths.json。牌面裁掉原图白边，保留裁切后的原生分辨率（约 818×1228，不放大）WebP（quality 85）；牌背原创；名牌与关键词不上牌面，正逆位开，纸边关。",
  "cardStyle": {
   "nameOn": false,
   "kwOn": false,
