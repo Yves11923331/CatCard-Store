@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """猫卡牌组商店 · 生成牌组包与 catalog.json
 
-用法：python3 tools/build_catalog.py [--check] [--only id1,id2]
+用法：python3 tools/build_catalog.py [--check | --catalog-only | --only id1,id2]
 
 --only 只重打指定牌组的包；其余牌组沿用现有包与哈希，用于局部更新，
 避免仓库级声明文件变动时连带重打无关牌组。
 """
+import base64
+import io
 import hashlib
 import json
 import os
@@ -121,13 +123,23 @@ def build_pack(deck, meta, faces_dir, out_path):
     return len(manifest['deck']['cards'])
 
 
+def thumbnail(path):
+    # 一次请求即可离线显示整份目录。原封面路径留给旧版客户端与仓库首页。
+    from PIL import Image
+    with Image.open(path) as im:
+        im.thumbnail((144, 216), Image.Resampling.LANCZOS)
+        buf = io.BytesIO()
+        im.convert('RGB').save(buf, 'WEBP', quality=82, method=6)
+    return base64.b64encode(buf.getvalue()).decode('ascii')
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--check', action='store_true', help='只校验清单与现有包是否一致')
-    parser.add_argument('--only', metavar='id1,id2', help='只重打这些牌组的包，其余沿用现有包')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--catalog-only', action='store_true', help='只更新清单和缩略图，不改 ZIP')
+    mode.add_argument('--check', action='store_true', help='只校验清单与现有包是否一致')
+    mode.add_argument('--only', metavar='id1,id2', help='只重打这些牌组的包，其余沿用现有包')
     args = parser.parse_args()
-    if args.check and args.only:
-        parser.error('--check 和 --only 不能同时使用')
     check = args.check
     only = set(filter(None, (args.only or '').split(',')))
     if only:
@@ -168,7 +180,7 @@ def main():
         if updated_at and re.match(r'^\d{4}-\d{2}-\d{2}', str(updated_at)):
             date_candidates.append(str(updated_at)[:10])
         before = sha256(out_path) if os.path.isfile(out_path) else None
-        if check:
+        if check or args.catalog_only:
             if not os.path.isfile(out_path):
                 raise SystemExit('缺少包：%s（先不带 --check 运行）' % out_path)
             card_count = len(deck.get('cards') or [])
@@ -199,6 +211,8 @@ def main():
         }
         if meta.get('cover') and not os.path.isfile(os.path.join(BASE, item['cover'])):
             raise SystemExit('缺少封面：%s' % item['cover'])
+        if item['cover']:
+            item['thumbWebp'] = thumbnail(os.path.join(BASE, item['cover']))
         decks_out.append(item)
         if not check and before != item['sha256']:
             print('  包已更新：%s %s -> %s' % (item['pack'], (before or '新')[:10], item['sha256'][:10]))
@@ -226,6 +240,8 @@ def main():
         'decks': sorted(decks_out, key=lambda x: (x.get('order', 999999), x['id'])),
     }
     text = json.dumps(catalog, ensure_ascii=False, indent=2) + '\n'
+    if len(text.encode('utf-8')) > 512 * 1024:
+        raise SystemExit('清单超过客户端 512 KiB 上限，请减小缩略图后再发布')
     if check:
         if not os.path.isfile(CATALOG) or open(CATALOG, encoding='utf-8').read() != text:
             raise SystemExit('catalog.json 与源数据不一致（重新运行脚本）')
@@ -233,7 +249,7 @@ def main():
     else:
         with open(CATALOG, 'w', encoding='utf-8') as f:
             f.write(text)
-        print('✓ 已生成 %d 副牌组的包与 catalog.json' % len(decks_out))
+        print('✓ 已生成 catalog.json，共 %d 副牌组' % len(decks_out))
         for d in decks_out:
             print('  %s %s · %d 张 · %.1f KB' % (d['id'], d['version'], d['cardCount'], d['size'] / 1024.0))
 
