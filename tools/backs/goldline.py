@@ -40,12 +40,12 @@ def document(title, body):
 '''
 
 
-def border():
+def border(outer=5.2, inner_w=2.2, corner_w=4.5):
     inner = 58
     return '\n'.join((
-        f'<rect x="42" y="42" width="{W-84}" height="{H-84}" rx="10" fill="none" stroke="url(#g)" stroke-width="5.2"/>',
-        f'<rect x="{inner}" y="{inner}" width="{W-2*inner}" height="{H-2*inner}" rx="6" fill="none" stroke="{GOLD}" stroke-width="2.2" opacity=".62"/>',
-        corner_marks(),
+        f'<rect x="42" y="42" width="{W-84}" height="{H-84}" rx="10" fill="none" stroke="url(#g)" stroke-width="{outer}"/>',
+        f'<rect x="{inner}" y="{inner}" width="{W-2*inner}" height="{H-2*inner}" rx="6" fill="none" stroke="{GOLD}" stroke-width="{inner_w}" opacity=".62"/>',
+        corner_marks(width=corner_w),
     ))
 
 
@@ -89,11 +89,11 @@ def dipper(cx, cy, scale, rot=0.0, node=9.0, sw=4.6, refined=False):
         if refined:
             parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{node*3.2:.1f}" fill="url(#soft)"/>')
         if refined and i in (0, 6):
-            parts.append(star4(x, y, node*2.7, sw=3.4))
+            parts.append(star4(x, y, node*2.7, sw=4.6))
             parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{node*.9:.1f}" fill="{GOLD_HI}"/>')
         elif refined:
             parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{node*1.6:.1f}" fill="none" '
-                         f'stroke="{GOLD}" stroke-width="2" opacity=".6"/>')
+                         f'stroke="{GOLD}" stroke-width="2.8" opacity=".65"/>')
             parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{node:.1f}" fill="{GOLD}"/>')
         else:
             score = 1.25 if i in (0, 3) else 1.0

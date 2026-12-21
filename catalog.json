@@ -98,20 +98,20 @@
     {
       "id": "mingtu",
       "name": "命途牌组",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "author": "猫卡",
-      "summary": "《崩坏：星穹铁道》十八条命途，卷首一张空白说明牌，每条命途 Ⅰ–Ⅳ 四张，共 73 张。牌面文字采用素字。",
+      "summary": "《崩坏：星穹铁道》十八条命途，每条命途 Ⅰ–Ⅳ 四张，共 72 张。牌面文字采用素字，读牌提示与素材声明在牌库「说明」里。",
       "tags": [
         "同人",
         "星穹铁道",
         "命途"
       ],
       "order": 50,
-      "cardCount": 73,
-      "size": 1948063,
-      "sha256": "d70f619ef276051c4bec55f43a4fbd6552eeaf59b8df7104cc20cda19bb9499f",
+      "cardCount": 72,
+      "size": 1947760,
+      "sha256": "fba31f0e76df6bf01a41dc476059064adb80c989511ce5b257ec9145e5f88b31",
       "cover": "covers/mingtu.jpg",
-      "pack": "packs/mingtu/1.1.2.zip",
+      "pack": "packs/mingtu/1.1.3.zip",
       "minAppVersion": "3.0.5",
       "license": "个人非商业同人二创；游戏素材权利归米哈游（HoYoverse）所有",
       "attribution": "牌面符号来自《崩坏：星穹铁道》的命途素材（开拓、存护、巡猎、毁灭、丰饶、智识、虚无、同谐、记忆、欢愉、繁育、秩序、神秘、贪饕、均衡共 15 张依 512×512 图标源重建为 1080×1620；不朽、纯美、终末 3 张于 1.1.1 由本项目用 AI 图像工具按原图构图高清重绘为 1080×1620），其中「纯美」为本项目重绘二创；牌背使用该作角色「三月七」的形象（重绘，1080×1620）。牌面与牌背均为无损 WebP。本项目与米哈游无关联、未获授权，如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE。",
@@ -120,7 +120,7 @@
     {
       "id": "ziwei28",
       "name": "紫薇星曜",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "猫卡",
       "summary": "紫微斗数十四主星、六吉、六煞与禄存、天马，共 28 张。黑底金线北斗牌背，环外 28 颗宿珠呼应二十八张牌；牌面以细线北斗与金环留白。每张牌都附有独立牌义。",
       "tags": [
@@ -131,14 +131,14 @@
       ],
       "order": 60,
       "cardCount": 28,
-      "size": 265413,
-      "sha256": "3e902e959d6083d84ab8ef3722ed1ee63bc03010b91619c551b657fc02899178",
+      "size": 277933,
+      "sha256": "16f66f2b170297ffe267e800d2ba9c53fe44dedcca373e9d0a3157ea5f086b5c",
       "cover": "covers/ziwei28.jpg",
-      "pack": "packs/ziwei28/1.2.1.zip",
+      "pack": "packs/ziwei28/1.2.2.zip",
       "minAppVersion": "3.0.5",
       "license": "牌义、排版和插画仅供个人非商业使用，其他用途须另获书面许可。",
       "attribution": "本项目依据传统星性撰写牌义。牌背、牌面底图与封面均由本项目以自编程序绘制。星名与关键词由猫卡排印，未引入第三方插画。",
-      "thumbWebp": "UklGRmIIAABXRUJQVlA4IFYIAADwKgCdASqQANgAPmEqkkckIiIhJFHsCIAMCWccR00f8QhcMWOjF945ni+e0wAPQ9ti+eI9Jf+632vefP9VYI1dH9FmkfUpGdyNWv92pAB+Z8K/131pn6j/uPYA/KP/S9K/6R8+P5z/cv2K+AX+af1j9gPbC9l37d+zv+uhUqsfcOeTqAeswD858PybK33+ow9W9PY663Ze/8XhNes6eqUEwoCBRCWv5/OHOep34C6lYX+EXCeM5qDXWrrosEXNKgOQAujfpxlx5oCVJvU9+XTJrJTllhlKZIJ6e6X5UW9xW1VlQ4GlDrMa2AaqfXWP0igB9z41EaOkkMcKQ6RcrbdP/V//IMyfVUjN1EvCZc0ljAnfbnA6wCssWfR3nRJtI10lAupKLQibfAXUqjDHVy9UeJXhE22LBdCrk9O4HWlarfqdOHQExbQxGPNxZ7wxoQd3M+LBLkAY3Oqm+/pNrUUAAP7/CKv9XOfoRg5RWgSfA7Bg+Zjg3K2jby8L+0wAQr5zz+SVtKZeadO8YjGHdECRrYADSAzdod2CseSd1z+NLTjbAb73ANEatxdyRRVqrmPp9jCxA/NZYG44Hbw8u4Y+7sQ9/OzSVOgIwo0Rnah9k8m3cxW5hS3srh1htKkiJrkJU8dmfd5WhibU7bZ1QcONhNUMCuFLSAqAwo+9SAVFP6af+nthtMl8l2XVsPRfzEYat9u40UjjqkjhwH9xSztxc+gCfWiDJBcFLcLf6qyLX1t0n4nhOE7VR9FU0We5YJm2lP3SvfPpS9GZRA0q6vbRvB4bPcBcjRLUl4ntrBdHsEMEZE1l1AzGHEBtcLzHxz9i3BqY5O9mdmE3WOWRFfynwZnlXG2tfF3KDZfxz/FP9XsYWpNG8uZiupDU2Itz4pdRowyl/0wX6iKpL8qJzWEHwXVmnSvf2/sBcJB7r4ma+zioW7N76ihSngrz+pzuFR4FH8Gpt4fT53SCSNA0Ydl7ziuHDN6OhRmnGrAviALWZcyRtnpFPlXov3Zv6c5QeVrZ8mHpgveKaO3VnoajJxBWCcLw8qLWp9NiqfZPqGJn4EFNUMm0I/yqT256YgIG9/+qfwrnrnYvFaUupc65pC51oBgQbGrbOwyyBTvrSAaI0TIP05U5SFNFxojWFkEEAZj+hcZY/F2fDDDx713+1YINfI8sp/asY8i37pGj8oUy441DivNYMpHYeaI7gLdOFOnggm4+z9688FKDLlTEWHrEekJmobGCt/S9cIxQLTQfIzITirKZeBo7nn2JLGfpoQZB0sKZSAODfCXzzAwfzPJOTofGSCOvJii5UWpsAx+/sShLZyq12OvPwo31YKD6sb6rK3FaU41om61KFG0tCXxTwedww+milKe0DyLEAN4sauqDAgy3FC2g25CcvK/wEJu5lQL/YmlGLXtg9zuZHx1pxHxraHh23wCl1U+lHQbPEmS9Pjjy+cGejfVVBlY0ITpuIK8hxueIRxCghbwxPaBdiHc2xjpOitJps4dsJTkCB0ddUclT0sd6aT1Plnl7Ajqf+ayeOvX3Yu/Ov6QliCGrTn3xMTQuC3xUVfkfZwaD49WiDOYvaUnkFtFfklrZu3NXM6oy8htoMeWQtbB1KMR8QxqMlJ85efwxPK855UCK/ZjAU9LQmCbyeLa5JGZcVFDnP7ouZ1mooDzzdDwnnkKWflL0q9fOqagv3oveDDo3MzH4gMQF0yACzMIGz7VvWROjKvB+M1GVqKrgknex/7P7OARkIE8pH65o4k0T2f0uE+bzARXnP7is8cbBF6G3DxBBmKx4bvqWcwJTyQ+Uv5bg/6aj3SHvHgkhunXc2Nih4JnjIQ7JvZo3VGcJ9bUumos2sCPxbbP6jk27GhSJIpdI89LGuD9+1brdn0YvAG+vzVSgYis13uS3X6IcLMbX61unNz17YhwLS0RDkcCMIhKl5+ma+iWmH+UX3yPA+G5DkusNj3ADa+2lmre+X5vm3L4nu0OB69G4N1IUib9jF0xkVziiRkQbr0fCtjraPCWtBK2Kk6qqWGbM9cvYpMDEzZlPpI+eNXiCiyovexMFEXR8nI5qla2+MEcJ7LdlBG6EgzWvmQgpT9fq4a3zRA+NxIo4toDxtnx8c/Yo0OyVHTMn35MYl64W8rIEQOK9jLenw3byo9ks6OEtl8Lz5Wp1DH1lHxBM86bFUmfsZNZYyGHjuk1D4aYfPdKsdGBH54X2mhAPtTrn+7jDiLQkybCAYrfjPQ+vq+y4pRZ6xt8IAaWJ36xpsD5Am5gEabMi0m/Pce0O2T9DY1B0P3lx0+aVCTAjIDGWMGtiRl/Mqka+lAUNjI+nDcUySYPm/5anj+a/u7S1xAVQUlGMKTAjvAR9aEBhpRONvERCYXCPFlepCzX/GDIkeaZWVye0lvBKs1GOj69x+9MCFK8ramV/LRNUFYIPrcb8mz07zmUoxmaRqw+nGQXfinmBLoK03uQNnn45GI6/nx1WoLe0CqEiT0AIgYdfo4/EUoCeLOJ5/s9+jayFyoC62+g9CA4+kiwueouJcoyXAIjEEf+M6x4L+Ce+QPk4v1OOm6iBZGHv4YncMwrIpWa/FCJ0qg6SxGRjJKDSuNxqS/AfF5Sjj00Oc6C5pmOcIa5ICk5U5B0+MfI/LPn5zYybZtEgp+p0CBIXNwTrtZA4i0MdzMedqhSv3N+E/C5QA2LVwdYce+Bxe6tOSdyT85wzCgYUjZs0Pc/Vq9fKrEmG/xMU7IO3kgsK+Fau/J267nnsJNo9ecqPwpntRlNIOEfvOmjHRyP82vNOywYauSDTWoS1E9MjSgVPtcMxWKOEhVcUXQLACPSQ4qR7U+Cgf/Jc24AA"
+      "thumbWebp": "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"
     },
     {
       "id": "huishu",
