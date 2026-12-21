@@ -75,13 +75,13 @@ def read_card(q,words):
 def deck(words,meta):
     style=dict(nameOn=False,kwOn=False,faceBg='#f9edd3',faceTex=None,imgScale=100,imgX=0,imgY=0,imgFilter='none')
     d=dict(format=1,key='huishu',name='洄书',oldNames=[],order=meta['order'],onTable=True,
-        addIfMissing=True,seed=True,symbols='none',useRev=False,
+        addIfMissing=True,seed=True,symbols='none',useRev=True,
         back=dict(template='huishu',color='#132e3b'),backEdge=False,faceEdge=False,
-        note='48 张，96 个席词，16 种四口形各三张。关正逆位。由 tools/huishu 下的四份词表生成。',
+        note='48 张双向牌。默认开启正逆位，牌义留空。',
         cardStyle=style,cards=[])
     for q in words:
-        d['cards'].append(dict(name=q['name'],keyword=q['core'],symbol=None,sym=None,
-            faceText=q['verse'],meaning=read_card(q,words),color=4,image=f"assets/deckimg/huishu/{q['id']}.webp",**style))
+        d['cards'].append(dict(name=q['name'],keyword='',symbol=None,sym=None,
+            faceText=None,meaning='',color=4,image=f"assets/deckimg/huishu/{q['id']}.webp",**style))
     return d
 
 def index(words):

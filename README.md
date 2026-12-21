@@ -31,13 +31,11 @@
 
 <img src="covers/huishu.jpg" width="128" align="right" alt="洄书封面，双鱼洄游">
 
-**48 张 · 10.6 MiB · 1.0.0**　原创双向占卜牌组
+**48 张 · 10.6 MiB · 1.1.0**　原创双向占卜牌组
 
-你读到「松线 · 手松才知谁牵线」，对面的人读到「放行 · 怕我牵时你会疼」。三张牌顶齐，从一边读心愿、手法和外相。换到另一边，再听一遍这场对话。
+默认开启正逆位，牌义与关键词留空。正位读「松线 · 手松才知谁牵线」，逆位读「放行 · 怕我牵时你会疼」。
 
-在猫卡商店刷新后安装，保持默认关闭正逆位。点开牌义，取左牌的心愿、中牌的手法、右牌的外相，连成一句。
-
-[使用手册](decks/huishu/README.md) · [下载 ZIP](https://yves11923331.github.io/CatCard-Store/packs/huishu/1.0.0.zip) · [逐张查字](decks/huishu/词典.md)
+[使用手册](decks/huishu/README.md) · [下载 ZIP](https://yves11923331.github.io/CatCard-Store/packs/huishu/1.1.0.zip)
 
 <br clear="right">
 

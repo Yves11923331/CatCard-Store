@@ -84,13 +84,13 @@ try {
           const i=new Image();i.src=src;await i.decode();sizes.push([i.naturalWidth,i.naturalHeight]);
         }
         return {id:d.id,count:d.cards.length,images:sizes,rev:d.useRev,store:d.storeId||null,
-          border:[d.backEdge,d.faceEdge],names:d.cards.map(c=>[c.name,c.keyword,c.meaning,c.nameOn,c.kwOn])};
+          border:[d.backEdge,d.faceEdge],names:d.cards.map(c=>[c.name,c.keyword,c.meaning,c.faceText||null,c.nameOn,c.kwOn])};
       });
       assert.equal(result.store,how==='shop'?'huishu':null);
       assert.deepEqual(result.images,Array(49).fill([1080,1620]));
-      assert.equal(result.rev,false);
+      assert.equal(result.rev,true);
       assert.deepEqual(result.border,[false,false]);
-      assert.deepEqual(result.names,deck.cards.map(c=>[c.name,c.keyword,c.meaning,false,false]));
+      assert.deepEqual(result.names,deck.cards.map(c=>[c.name,'','',null,false,false]));
       await go('table');
       await page.evaluate(id=>MoKa.table.playDeck(id),result.id);
       if(how==='shop'){
@@ -118,8 +118,7 @@ try {
       await snap('table');
       await page.locator('#desk-canvas .tcard').nth(1).click();
       await page.waitForSelector('#meaning-layer:not(.is-hidden)');
-      const body=await page.textContent('.meaning-body');
-      assert(body.includes('三张顶齐')&&body.includes('心愿')&&body.includes('同形'));
+      assert.equal(await page.locator('.mh-keyword,.meaning-index').count(),0);
       if (how==='shop')assert.equal(await page.textContent('.mh-name'),'松线');
       await snap('meaning');
       await page.click('#mh-face');

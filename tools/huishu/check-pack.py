@@ -56,7 +56,7 @@ def check():
         assert (m['app'],m['kind'],m['ver']) == ('moka','moka-deck-v1',2)
         d = m['deck']
         assert len(d['cards'])==48 and d['name']=='洄书'
-        assert all(d[k] is False for k in ('useRev','backEdge','faceEdge'))
+        assert d['useRev'] is True and not d['backEdge'] and not d['faceEdge']
         files = [d['backImagePath']] + [c['imagePath'] for c in d['cards']]
         assert len(set(files))==49 and m['images']==dict.fromkeys(files,'image/webp')
         assert sorted(z.namelist())==sorted(files+['manifest.json','NOTICE','RIGHTS.md'])
@@ -75,8 +75,7 @@ def check():
             assert src.pop('image') == 'assets/deckimg/huishu/'+name
             assert dict(src,imagePath=file) == d['cards'][i-1]
             assert not src['nameOn'] and not src['kwOn']
-            assert (src['name'],src['keyword'],src['faceText'])==(w['name'],w['core'],w['verse'])
-            assert all(w[key] in src['meaning'] for key in ('kernel','senses','other','echo','test','ask'))
+            assert (src['name'],src['keyword'],src['faceText'],src['meaning'])==(w['name'],'',None,'')
         assert len(hashes)==49
     print('✓ 48 张、1 张牌背、192 个图版接口、牌文、封面及随包声明通过。')
     print(path.name,item['size'],item['sha256'])
