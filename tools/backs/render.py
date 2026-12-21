@@ -6,7 +6,7 @@ from pathlib import Path
 
 import cairosvg
 import numpy as np
-from PIL import Image, ImageChops, ImageColor, ImageFilter
+from PIL import Image, ImageColor, ImageFilter
 
 import lightcone
 import tree
@@ -71,10 +71,7 @@ def raster(art):
 def render(key):
     art = ziwei28.draw() if key == 'ziwei28' else lightcone.draw(key)
     result = raster(art)
-    if key == 'ziwei28':
-        # 消除栅格化的亚像素偏差，让上下两半旋转重合。
-        result = ImageChops.blend(result, result.transpose(Image.Transpose.ROTATE_180), .5)
-    else:
+    if key != 'ziwei28':
         result = foil_lustre(result, key)
     return art, result
 
@@ -98,7 +95,7 @@ def main():
         if key == 'ziwei28':
             face = tree.draw()
             (deck / 'face.svg').write_text(face, encoding='utf-8')
-            raster(face).save(deck / 'faces/magnolia.webp', quality=95, method=5)
+            raster(face).save(deck / 'faces/beidou.webp', quality=95, method=5)
         print(key, result.size, flush=True)
 
 

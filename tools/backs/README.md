@@ -11,8 +11,8 @@ python3 tools/backs/render.py lightcone lightcone3 lightcone4 lightcone5
 省略牌组名时绘制五副。省略 `--dest` 时写回仓库。脚本只输出图稿、安装用图和封面，不修改清单或 ZIP。
 
 - 四款光锥共用 `lightcone.py` 中的原版坐标。主星位于 (50, 66)，轨道倾斜 24°。各版颜色和下端星数分别设定。制版时在矢量图稿上叠加星尘和辉光。
-- 紫薇牌背由 `ziwei28.py` 绘制。双鹤、山水和星图沿牌心旋转对称。安装用图在缩小后再与旋转 180° 的图混合，消除栅格化误差。
-- `tree.py` 生成紫薇的 `face.svg` 和共用底图 `faces/magnolia.webp`。28 张牌都引用 `assets/deckimg/ziwei28/magnolia.webp`，打包只存一份。星名与关键词由猫卡排在 40% 和 60% 的位置，花枝穿过两行字时淡化。调图后检查默认 100 px 牌宽和放大效果。
+- 紫薇牌背由 `ziwei28.py` 绘制。黑底金线北斗，环外 28 颗宿珠对应二十八张牌。边框、四芒星与北斗坐标放在 `goldline.py`，牌面底图共用。
+- `tree.py` 生成紫薇的 `face.svg` 和共用底图 `faces/beidou.webp`。28 张牌都引用 `assets/deckimg/ziwei28/beidou.webp`，打包只存一份。星名与关键词由猫卡排在 40% 和 60% 的位置。调图后检查默认 100 px 牌宽和放大效果。
 - 每副只保留一个安装用牌背 `faces/_back.png`。同目录如有旧版 `_back.jpg`，构建脚本会优先选用它。
 
 发布前先按[维护指南](../../维护指南.md)更新版本与声明。只重打有变动的牌组，旧 ZIP 和原图分片原样保留。
