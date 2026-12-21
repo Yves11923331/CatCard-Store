@@ -24,7 +24,7 @@
 | [光锥 · 全部](decks/lightcone/RIGHTS.md) | [命途牌组](decks/mingtu/RIGHTS.md) | [紫薇星曜](decks/ziwei28/RIGHTS.md) |
 |:---:|:---:|:---:|
 | <img src="covers/lightcone.jpg" width="160" alt="光锥合集封面"> | <img src="covers/mingtu.jpg" width="160" alt="命途封面"> | <img src="covers/ziwei28.jpg" width="160" alt="紫薇星曜封面"> |
-| **172 张** · 26.8 MiB | **73 张** · 1.9 MiB | **28 张** · 0.23 MiB |
+| **172 张** · 26.8 MiB | **73 张** · 1.9 MiB | **28 张** · 0.25 MiB |
 | 先看满版插画，再读故事 | 从十八条命途抽一个符号 | 从黑底金线北斗读星名和星性 |
 
 ### 洄书 · 一排牌，两个人的心声
@@ -86,7 +86,7 @@
 
 **命途 1.1.1** 由一张卷首说明牌和十八条命途组成，每条四张（Ⅰ 至 Ⅳ）。
 
-**紫薇星曜 1.2.0** 收录十四主星、六吉、六煞和禄存、天马。黑底金线北斗牌背，环外 28 颗宿珠呼应二十八张牌；牌面顶部是北斗、底部是细线星环，中段留给星名与关键词。28 张牌共用[同一幅底图](decks/ziwei28/faces/beidou.webp)，文字仍可在猫卡中编辑。
+**紫薇星曜 1.2.1** 收录十四主星、六吉、六煞和禄存、天马。黑底金线北斗牌背，环外 28 颗宿珠呼应二十八张牌；牌面顶部是北斗、底部是细线星环，中段留给星名与关键词。28 张牌共用[同一幅底图](decks/ziwei28/faces/beidou.webp)，文字仍可在猫卡中编辑。
 
 <img src="covers/ziwei28.jpg" width="160" alt="黑底金线北斗牌背，环外 28 颗宿珠">　<img src="decks/ziwei28/faces/beidou.webp" width="160" alt="黑底金线北斗共用底图，星名与关键词在应用内排印">
 

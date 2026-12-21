@@ -43,13 +43,13 @@ def document(title, body):
 def border():
     inner = 58
     return '\n'.join((
-        f'<rect x="42" y="42" width="{W-84}" height="{H-84}" rx="10" fill="none" stroke="url(#g)" stroke-width="3.2"/>',
-        f'<rect x="{inner}" y="{inner}" width="{W-2*inner}" height="{H-2*inner}" rx="6" fill="none" stroke="{GOLD}" stroke-width="1.1" opacity=".55"/>',
+        f'<rect x="42" y="42" width="{W-84}" height="{H-84}" rx="10" fill="none" stroke="url(#g)" stroke-width="5.2"/>',
+        f'<rect x="{inner}" y="{inner}" width="{W-2*inner}" height="{H-2*inner}" rx="6" fill="none" stroke="{GOLD}" stroke-width="2.2" opacity=".62"/>',
         corner_marks(),
     ))
 
 
-def corner_marks(inset=80, length=26, width=3):
+def corner_marks(inset=80, length=28, width=4.5):
     parts = []
     for sx in (1, -1):
         for sy in (1, -1):
@@ -60,7 +60,7 @@ def corner_marks(inset=80, length=26, width=3):
     return '\n'.join(parts)
 
 
-def star4(cx, cy, R, sw=3.2, fill='none', r=None):
+def star4(cx, cy, R, sw=4.2, fill='none', r=None):
     r = R * 0.18 if r is None else r
     d = (f'M{cx:.1f} {cy-R:.1f} Q{cx+r*.5:.1f} {cy-r*.5:.1f} {cx+R:.1f} {cy:.1f} '
          f'Q{cx+r*.5:.1f} {cy+r*.5:.1f} {cx:.1f} {cy+R:.1f} '
@@ -80,7 +80,7 @@ def dipper_points(cx, cy, scale, rot=0.0):
     return pts
 
 
-def dipper(cx, cy, scale, rot=0.0, node=9.0, sw=3.4, refined=False):
+def dipper(cx, cy, scale, rot=0.0, node=9.0, sw=4.6, refined=False):
     pts = dipper_points(cx, cy, scale, rot)
     d = 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)
     parts = [f'<path d="{d}" fill="none" stroke="url(#g)" stroke-width="{sw}" '
@@ -89,11 +89,11 @@ def dipper(cx, cy, scale, rot=0.0, node=9.0, sw=3.4, refined=False):
         if refined:
             parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{node*3.2:.1f}" fill="url(#soft)"/>')
         if refined and i in (0, 6):
-            parts.append(star4(x, y, node*2.7, sw=2.2))
+            parts.append(star4(x, y, node*2.7, sw=3.4))
             parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{node*.9:.1f}" fill="{GOLD_HI}"/>')
         elif refined:
             parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{node*1.6:.1f}" fill="none" '
-                         f'stroke="{GOLD}" stroke-width="1.2" opacity=".5"/>')
+                         f'stroke="{GOLD}" stroke-width="2" opacity=".6"/>')
             parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{node:.1f}" fill="{GOLD}"/>')
         else:
             score = 1.25 if i in (0, 3) else 1.0

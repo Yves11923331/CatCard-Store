@@ -19,22 +19,22 @@
 </radialGradient>
 </defs>
 <rect width="1080" height="1620" fill="url(#bg)"/>
-<rect x="42" y="42" width="996" height="1536" rx="10" fill="none" stroke="url(#g)" stroke-width="3.2"/>
-<rect x="58" y="58" width="964" height="1504" rx="6" fill="none" stroke="#c9a35b" stroke-width="1.1" opacity=".55"/>
-<path d="M106 80H80V106" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="square"/>
-<path d="M106 1540H80V1514" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="square"/>
-<path d="M974 80H1000V106" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="square"/>
-<path d="M974 1540H1000V1514" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="square"/>
-<path d="M377.5 272.1L403.5 342.6L475.7 334.4L480.4 267.4L555.3 266.3L618.7 276.1L689.9 236.5" fill="none" stroke="url(#g)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity=".92"/>
-<circle cx="377.5" cy="272.1" r="6.8" fill="#e7c98a"/>
-<circle cx="403.5" cy="342.6" r="5.4" fill="#c9a35b"/>
-<circle cx="475.7" cy="334.4" r="5.4" fill="#c9a35b"/>
-<circle cx="480.4" cy="267.4" r="6.8" fill="#e7c98a"/>
-<circle cx="555.3" cy="266.3" r="5.4" fill="#c9a35b"/>
-<circle cx="618.7" cy="276.1" r="5.4" fill="#c9a35b"/>
-<circle cx="689.9" cy="236.5" r="5.4" fill="#c9a35b"/>
-<path d="M 200 1340 A 430 430 0 0 1 880 1340" fill="none" stroke="#c9a35b" stroke-width="1.2" opacity=".25"/>
-<line x1="410" y1="1440" x2="670" y2="1440" stroke="#c9a35b" stroke-width="1.5" opacity=".65"/>
-<circle cx="540" cy="1440" r="16" fill="none" stroke="#c9a35b" stroke-width="1.2" opacity=".7"/>
-<circle cx="540" cy="1440" r="6" fill="#e7c98a"/>
+<rect x="42" y="42" width="996" height="1536" rx="10" fill="none" stroke="url(#g)" stroke-width="5.2"/>
+<rect x="58" y="58" width="964" height="1504" rx="6" fill="none" stroke="#c9a35b" stroke-width="2.2" opacity=".62"/>
+<path d="M108 80H80V108" fill="none" stroke="url(#g)" stroke-width="4.5" stroke-linecap="square"/>
+<path d="M108 1540H80V1512" fill="none" stroke="url(#g)" stroke-width="4.5" stroke-linecap="square"/>
+<path d="M972 80H1000V108" fill="none" stroke="url(#g)" stroke-width="4.5" stroke-linecap="square"/>
+<path d="M972 1540H1000V1512" fill="none" stroke="url(#g)" stroke-width="4.5" stroke-linecap="square"/>
+<path d="M377.5 272.1L403.5 342.6L475.7 334.4L480.4 267.4L555.3 266.3L618.7 276.1L689.9 236.5" fill="none" stroke="url(#g)" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" opacity=".92"/>
+<circle cx="377.5" cy="272.1" r="8.0" fill="#e7c98a"/>
+<circle cx="403.5" cy="342.6" r="6.4" fill="#c9a35b"/>
+<circle cx="475.7" cy="334.4" r="6.4" fill="#c9a35b"/>
+<circle cx="480.4" cy="267.4" r="8.0" fill="#e7c98a"/>
+<circle cx="555.3" cy="266.3" r="6.4" fill="#c9a35b"/>
+<circle cx="618.7" cy="276.1" r="6.4" fill="#c9a35b"/>
+<circle cx="689.9" cy="236.5" r="6.4" fill="#c9a35b"/>
+<path d="M 200 1340 A 430 430 0 0 1 880 1340" fill="none" stroke="#c9a35b" stroke-width="2" opacity=".32"/>
+<line x1="410" y1="1440" x2="670" y2="1440" stroke="#c9a35b" stroke-width="2.6" opacity=".75"/>
+<circle cx="540" cy="1440" r="16" fill="none" stroke="#c9a35b" stroke-width="2" opacity=".8"/>
+<circle cx="540" cy="1440" r="7.5" fill="#e7c98a"/>
 </svg>
