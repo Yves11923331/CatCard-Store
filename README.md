@@ -41,6 +41,20 @@
 
 <br clear="right">
 
+### 棱光塔罗 · 从一张牌读到两张牌
+
+<img src="covers/prism78.jpg" width="128" align="right" alt="棱光塔罗封面，星下的旅人倾倒两壶水">
+
+**78 张 · 13.3 MiB · 1.0.0**　韦特体系 · 默认开启正逆位
+
+愚者踏向崖边，隐者提灯照路，宝剑十的夜空下露出第一道晨光。全套用彩色几何插画重新构图，按猫卡的 2∶3 牌面排印中英文名称和编号。
+
+每张都有正位、逆位、感情、工作和双牌实战。78 个案例各读两次，第二张保持原来的方向，只翻转第一张，观察解读如何变化。
+
+[逐张查阅牌义](decks/prism78/README.md) · [下载 ZIP](https://yves11923331.github.io/CatCard-Store/packs/prism78/1.0.0.zip) · [绘制源文件](tools/prism78/)
+
+<br clear="right">
+
 ### 光锥 · 读一段故事
 
 翻开牌时，画面不叠牌名和关键词。再点一下才会看到光锥名称、所属命途和故事。想找某一张？在 [光锥名录](光锥名录.md) 中按名字或编号搜索。
@@ -100,6 +114,7 @@
 - **光锥**：索引与图文来源见 [Mar-7th/StarRailRes · 03907e79](https://github.com/Mar-7th/StarRailRes/tree/03907e79) 和 [上游许可全文](AGPL-3.0.txt)。上游项目的 AGPL-3.0 不代表游戏权利人对二创的授权。图片裁切、编码和故事文本的整理方式见 [光锥说明](decks/lightcone/RIGHTS.md)。
 - **命途**：含命途图标、重绘的三月七牌背和 AI 辅助重绘的部分牌面，见 [来源说明](decks/mingtu/RIGHTS.md)。**紫薇星曜**的文字和插画另见 [使用条件](decks/ziwei28/RIGHTS.md)。
 - **洄书**的双向图版用自编程序绘制，牌文和图像有生成式 AI 辅助。供个人非商业使用，见[创作与使用说明](decks/huishu/RIGHTS.md)。
+- **棱光塔罗**沿用传统塔罗意象，程序绘制的原创插画和中文牌义有生成式 AI 辅助。供个人非商业使用，见[创作与使用说明](decks/prism78/RIGHTS.md)。
 - [MIT](LICENSE) 只覆盖本仓库自编脚本，不覆盖牌组、封面、横幅图像、牌包或第三方素材。各副牌的权利说明已在本页列出，下载包也附有 `NOTICE` 和 `RIGHTS.md`。
 - 署名有误或需要下架，请 [邮件联系](mailto:yi1091080191@gmail.com) 或 [提交 Issue](https://github.com/Yves11923331/CatCard-Store/issues)，附上牌组名与具体卡名即可。确认后会处理相关源文件、封面、展示图与下载包。
 
