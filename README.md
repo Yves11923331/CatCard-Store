@@ -27,6 +27,20 @@
 | **172 张** · 25.7 MiB | **73 张** · 1.9 MiB | **28 张** · 58 KiB |
 | 先看满版插画，再读故事 | 从十八条命途抽一个符号 | 纯文字，读传统星曜的含义 |
 
+### 洄书 · 一排牌，两个人的心声
+
+<img src="covers/huishu.jpg" width="128" align="right" alt="洄书封面，双鱼洄游">
+
+**48 张 · 10.6 MiB · 1.0.0**　原创双向占卜牌组
+
+你读到「松线 · 手松才知谁牵线」，对面的人读到「放行 · 怕我牵时你会疼」。三张牌顶齐，从一边读心愿、手法和外相。换到另一边，再听一遍这场对话。
+
+在猫卡商店刷新后安装，保持默认关闭正逆位。点开牌义，取左牌的心愿、中牌的手法、右牌的外相，连成一句。
+
+[使用手册](decks/huishu/README.md) · [下载 ZIP](https://yves11923331.github.io/CatCard-Store/packs/huishu/1.0.0.zip) · [逐张查字](decks/huishu/词典.md)
+
+<br clear="right">
+
 ### 光锥 · 读一段故事
 
 翻开牌时，画面不叠牌名和关键词。再点一下才会看到光锥名称、所属命途和故事。想找某一张？在 [光锥名录](光锥名录.md) 中按名字或编号搜索。
@@ -79,7 +93,8 @@
 
 - **光锥**：索引与图文来源见 [Mar-7th/StarRailRes · 03907e79](https://github.com/Mar-7th/StarRailRes/tree/03907e79) 和 [上游许可全文](AGPL-3.0.txt)。上游项目的 AGPL-3.0 不代表游戏权利人对二创的授权。图片裁切、编码和故事文本的整理方式见 [光锥说明](decks/lightcone/RIGHTS.md)。
 - **命途**：含命途图标、重绘的三月七牌背和 AI 辅助重绘的部分牌面，见 [来源说明](decks/mingtu/RIGHTS.md)。**紫薇星曜**的文字和排版另见 [使用条件](decks/ziwei28/RIGHTS.md)。
-- [MIT](LICENSE) 只覆盖本仓库自编脚本，不覆盖牌组、封面、横幅图像、牌包或第三方素材。每副牌的权利说明已链接在上表，下载包也附有 `NOTICE` 和 `RIGHTS.md`。
+- **洄书**的双向图版用自编程序绘制，牌文和图像有生成式 AI 辅助。供个人非商业使用，见[创作与使用说明](decks/huishu/RIGHTS.md)。
+- [MIT](LICENSE) 只覆盖本仓库自编脚本，不覆盖牌组、封面、横幅图像、牌包或第三方素材。各副牌的权利说明已在本页列出，下载包也附有 `NOTICE` 和 `RIGHTS.md`。
 - 署名有误或需要下架，请 [邮件联系](mailto:yi1091080191@gmail.com) 或 [提交 Issue](https://github.com/Yves11923331/CatCard-Store/issues)，附上牌组名与具体卡名即可。确认后会处理相关源文件、封面、展示图与下载包。
 
 [上架与维护](维护指南.md) · [光锥制作与更新](光锥制作与更新说明.md) · [应用读取的清单](https://yves11923331.github.io/CatCard-Store/catalog.json) · [猫卡源码](https://github.com/Yves11923331/CatCard)
