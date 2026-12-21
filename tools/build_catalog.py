@@ -78,6 +78,9 @@ def build_pack(deck, meta, faces_dir, out_path):
             'cards': [],
         },
     }
+    # 牌组说明随包下发（结构同内置牌组的 manual），装好后牌库里的「说明」直接读它。
+    if deck.get('manual'):
+        manifest['deck']['manual'] = deck['manual']
     for ext in ('.jpg', '.jpeg', '.png', '.webp'):
         bp = os.path.join(faces_dir, '_back' + ext)
         if os.path.isfile(bp):
@@ -85,8 +88,13 @@ def build_pack(deck, meta, faces_dir, out_path):
             break
     else:
         raise SystemExit('%s 缺少 faces/_back.jpg（或 png/webp）' % deck.get('key'))
+    style = deck.get('cardStyle') or {}
     for c in deck.get('cards') or []:
         card = json.loads(json.dumps(c))
+        # deck.cardStyle 是整副默认样式；单卡没写的字段在这里补上，免得上架后回落成应用默认样式。
+        for k, v in style.items():
+            if card.get(k) is None:
+                card[k] = v
         img, img_hi = card.get('image'), card.get('imageHi')
         card.pop('image', None)
         card.pop('imageHi', None)
