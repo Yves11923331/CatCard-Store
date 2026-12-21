@@ -1,6 +1,6 @@
 {
   "id": "lightcone5",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "猫卡",
   "tags": [
     "同人",
@@ -8,11 +8,11 @@
     "光锥",
     "五星"
   ],
-  "summary": "《崩坏：星穹铁道》五星光锥 73 张。满版光锥插画；牌名与关键词不上牌面，默认开启正逆位、关闭纸边（牌组级可调）；牌名、命途与光锥故事（牌义）来自 StarRailRes 数据。",
+  "summary": "《崩坏：星穹铁道》五星光锥 73 张。星轨牌背沿用原构图，细化星芒、轨道刻度与星尘。牌面保留满版插画，点开可读牌名、命途和故事。默认开启正逆位，关闭纸边。",
   "cover": "covers/lightcone5.jpg",
   "license": "个人非商业同人二创；游戏素材与文本权利归米哈游（HoYoverse）所有；数据来源 Mar-7th/StarRailRes（AGPL-3.0）",
-  "attribution": "光锥插画、光锥名称、命途名称与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并按 2:3 居中裁切，保留原生分辨率（约 818×1228，不放大）以 WebP quality 85 编码，隐藏牌名与关键词，牌背为本项目原创 SVG，并光栅化为 1080×1620 PNG。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/<id>/RIGHTS.md。",
+  "attribution": "光锥插画、光锥名称、命途名称与故事文本来自米哈游《崩坏：星穹铁道》，索引与数据取自 GitHub 项目 Mar-7th/StarRailRes（AGPL-3.0，commit 03907e79，2026-12-16 取数）；牌面裁去原图白边并按 2:3 居中裁切，保留原生分辨率（约 818×1228，不放大）以 WebP quality 85 编码，隐藏牌名与关键词，牌背与封面由本项目使用生成式 AI 辅助设计，以自编程序绘制。本项目与米哈游无关联、未获授权，仅供个人非商业使用；如有侵权请联系 yi1091080191@gmail.com 删除。详见仓库 NOTICE 与 decks/lightcone5/RIGHTS.md。",
   "minAppVersion": "3.0.6",
   "order": 40,
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-21"
 }

@@ -4,8 +4,8 @@
 牌组：光锥 · 全部（key: lightcone）
 作者：猫卡（见 meta.json）
 张数：172
-当前版本：1.2.0
-分发位置：decks/lightcone/ 为源数据；packs/lightcone/1.2.0.zip 为下载包；
+当前版本：1.2.1
+分发位置：decks/lightcone/ 为源数据；packs/lightcone/1.2.1.zip 为下载包；
           covers/lightcone.jpg 为商店封面。
 适用声明：本文件、仓库根目录 NOTICE 与 LICENSE。涉及第三方素材时，
 按本文件与根 NOTICE 中的第三方素材条款使用。
@@ -31,8 +31,10 @@
     发布。本项目于 2026-12-16 取数，所用版本为 commit 03907e79。
     取自该项目的部分按 AGPL-3.0 使用，并按需遵守其署名、许可文本
     保留与相同方式共享等要求。
-  · 牌背（back.svg 与由该 SVG 光栅化的 1080×1620 faces/_back.png）
-    为本项目原创设计，不使用 StarRailRes 的图片数据。
+  · 牌背与封面由本项目使用生成式 AI 辅助设计，以自编程序绘制。
+    1.2.1 沿用原版星芒构图，在 back.svg 上补充切面、刻度与星轨，
+    制版时加上星尘和辉光，输出 1080×1620 的 faces/_back.png。
+    牌背未使用 StarRailRes 的图片数据。
   · 光锥名称、命途、技能与故事文本、牌面原图及相关游戏内容的知识产权，
     归米哈游及各自原权利方所有。
   · 本项目与米哈游无关联，未获授权或背书。StarRailRes 的 AGPL-3.0
@@ -62,4 +64,4 @@ yi1091080191@gmail.com，或在仓库开 Issue，说明涉及的牌组、文件�
 decks/lightcone/ 源文件、packs/lightcone/ 下载包、covers/lightcone.jpg
 封面与 catalog.json 中的条目，停止继续分发。
 
-本文件最后更新：2026-12-16
+本文件最后更新：2026-12-21

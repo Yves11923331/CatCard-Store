@@ -29,6 +29,7 @@ OUT = ROOT / 'originals' / 'v1'
 LIMIT = 16 * 1024 * 1024
 STARS = ('3', '4', '5')
 ALL = 'lightcone'
+BASE_VERSION = '1.2.0'  # v1 索引绑定首次发布时的四个 ZIP。
 DOCS = ('NOTICE', 'RIGHTS.md', 'AGPL-3.0.txt', 'ORIGINALS.md')
 
 
@@ -67,13 +68,15 @@ def base_decks():
         deck = load(source / 'deck.json')
         require(deck['key'] == key and path == ROOT / 'packs' / key / (entry['version'] + '.zip'), key)
         require(path.stat().st_size == entry['size'] and digest(path.read_bytes()) == entry['sha256'], path)
-        decks[key] = {'sha256': entry['sha256'], 'parts': []}
+        frozen = ROOT / 'packs' / key / (BASE_VERSION + '.zip')
+        decks[key] = {'sha256': digest(frozen.read_bytes()), 'parts': []}
         order = ids[key] = []
-        with zipfile.ZipFile(path) as z:
+        with zipfile.ZipFile(path) as z, zipfile.ZipFile(frozen) as original:
             m = json.loads(z.read('manifest.json'))
+            baseline = json.loads(original.read('manifest.json'))['deck']['cards']
             require((m['app'], m['kind'], m['ver']) == ('moka', 'moka-deck-v1', 2), key + ' 格式')
             packed = m['deck']['cards']
-            require(len(packed) == len(deck['cards']) == entry['cardCount'] > 0, key + ' 张数')
+            require(len(baseline) == len(packed) == len(deck['cards']) == entry['cardCount'] > 0, key + ' 张数')
             for n, (src, card) in enumerate(zip(deck['cards'], packed)):
                 match = re.fullmatch(r'assets/deckimg/' + key + r'/([0-9]+)\.webp', src['image'])
                 require(match and not src.get('imageHi'), f'{key} #{n} 图片引用')
@@ -83,6 +86,7 @@ def base_decks():
                 fields = ('name', 'keyword', 'meaning')
                 require(all(src[k] == card[k] for k in fields), f'{key} #{n} 卡序或文本不符')
                 webp = z.read(ref)
+                require(webp == original.read(baseline[n]['imagePath']), f'{key} {cid} 牌面与原图 v1 基线不符')
                 require(webp == (source / 'faces' / (cid + '.webp')).read_bytes(), f'{key} {cid} 牌面不符')
                 require(webp[:4] == b'RIFF' and webp[8:12] == b'WEBP', f'{key} {cid} 并非 WebP')
                 # 合集先算一次；分组须逐字节对应（SHA-256），才能共用同一个 preview。
@@ -98,6 +102,21 @@ def base_decks():
     union = [cid for star in STARS for cid in ids[ALL + star]]
     require(sorted(union, key=int) == ids[ALL], '三个星级不构成合集的无重复划分')
     return decks, ids, hashes
+
+
+def documents(star):
+    # 根 NOTICE 和牌组声明会随新版本变化。已发布的 v1 文档取自该星级首片，
+    # 再对所有分片逐字节复核，连同首片的 SHA-256 一起对照已发布的索引。
+    first = OUT / f'{star}-01.zip'
+    if first.is_file():
+        require(first.stat().st_size <= LIMIT, first)
+        with zipfile.ZipFile(first) as z:
+            for name in DOCS:
+                info = z.getinfo(name)
+                require(info.compress_type == zipfile.ZIP_STORED and info.file_size <= LIMIT, name)
+            return [(name, z.read(name)) for name in DOCS]
+    folder = ROOT / 'decks' / (ALL + star)
+    return [(name, ((folder if name == 'RIGHTS.md' else ROOT) / name).read_bytes()) for name in DOCS]
 
 
 def validate_png(name, raw, upstream):
@@ -167,7 +186,7 @@ def main():
         OUT.mkdir(parents=True, exist_ok=True)
     for star in STARS:
         key = ALL + star
-        docs = [(name, ((ROOT / 'decks' / key if name == 'RIGHTS.md' else ROOT) / name).read_bytes()) for name in DOCS]
+        docs = documents(star)
         overhead = 22 + sum(zip_size(*item) for item in docs)
         images = []
         size = overhead

@@ -80,7 +80,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "天机",
@@ -116,7 +117,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "太阳",
@@ -152,7 +154,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "武曲",
@@ -188,7 +191,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "天同",
@@ -224,7 +228,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "廉贞",
@@ -260,7 +265,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "天府",
@@ -296,7 +302,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "太阴",
@@ -332,7 +339,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "贪狼",
@@ -368,7 +376,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "巨门",
@@ -404,7 +413,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "天相",
@@ -440,7 +450,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "天梁",
@@ -476,7 +487,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "七杀",
@@ -512,7 +524,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "破军",
@@ -548,7 +561,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "左辅",
@@ -584,7 +598,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "右弼",
@@ -620,7 +635,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "文昌",
@@ -656,7 +672,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "文曲",
@@ -692,7 +709,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "天魁",
@@ -728,7 +746,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "天钺",
@@ -764,7 +783,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "擎羊",
@@ -800,7 +820,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "陀罗",
@@ -836,7 +857,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "火星",
@@ -872,7 +894,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "铃星",
@@ -908,7 +931,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "地空",
@@ -944,7 +968,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "地劫",
@@ -980,7 +1005,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "禄存",
@@ -1016,7 +1042,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     },
     {
       "name": "天马",
@@ -1052,7 +1079,8 @@
       "imgScale": 100,
       "imgX": 0,
       "imgY": 0,
-      "imgFilter": "none"
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/magnolia.webp"
     }
   ]
 }
