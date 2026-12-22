@@ -27,14 +27,14 @@
 <path d="M972 1540H1000V1512" fill="none" stroke="url(#g)" stroke-width="4.5" stroke-linecap="square"/>
 <circle cx="540" cy="255" r="34" fill="none" stroke="url(#g)" stroke-width="4.2"/>
 <path d="M540.0 239.0 Q541.4 253.6 556.0 255.0 Q541.4 256.4 540.0 271.0 Q538.6 256.4 524.0 255.0 Q538.6 253.6 540.0 239.0Z" fill="#e7c98a" stroke="url(#g)" stroke-width="2.6" stroke-linejoin="round"/>
-<line x1="540.0" y1="209.0" x2="540.0" y2="161.0" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity="1"/>
-<rect x="520.0" y="117.0" width="40" height="40" fill="none" stroke="url(#g)" stroke-width="4" transform="rotate(45 540.0 137.0)"/>
-<line x1="586.0" y1="255.0" x2="634.0" y2="255.0" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity="1"/>
-<rect x="638.0" y="235.0" width="40" height="40" fill="none" stroke="url(#g)" stroke-width="4" transform="rotate(45 658.0 255.0)"/>
-<line x1="540.0" y1="301.0" x2="540.0" y2="349.0" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity="1"/>
-<rect x="520.0" y="353.0" width="40" height="40" fill="none" stroke="url(#g)" stroke-width="4" transform="rotate(45 540.0 373.0)"/>
-<line x1="494.0" y1="255.0" x2="446.0" y2="255.0" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity="1"/>
-<rect x="402.0" y="235.0" width="40" height="40" fill="none" stroke="url(#g)" stroke-width="4" transform="rotate(45 422.0 255.0)"/>
+<line x1="540.0" y1="213.0" x2="540.0" y2="171.0" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="523.0" y="136.0" width="34" height="34" fill="none" stroke="url(#g)" stroke-width="4" transform="rotate(45 540.0 153.0)"/>
+<line x1="582.0" y1="255.0" x2="624.0" y2="255.0" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="625.0" y="238.0" width="34" height="34" fill="none" stroke="url(#g)" stroke-width="4" transform="rotate(45 642.0 255.0)"/>
+<line x1="540.0" y1="297.0" x2="540.0" y2="339.0" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="523.0" y="340.0" width="34" height="34" fill="none" stroke="url(#g)" stroke-width="4" transform="rotate(45 540.0 357.0)"/>
+<line x1="498.0" y1="255.0" x2="456.0" y2="255.0" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<rect x="421.0" y="238.0" width="34" height="34" fill="none" stroke="url(#g)" stroke-width="4" transform="rotate(45 438.0 255.0)"/>
 <text x="540" y="468" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="58" font-weight="600" letter-spacing="8" fill="#e7c98a">四化</text>
 <path d="M 200 1340 A 430 430 0 0 1 880 1340" fill="none" stroke="#c9a35b" stroke-width="2" opacity=".32"/>
 <line x1="410" y1="1440" x2="670" y2="1440" stroke="#c9a35b" stroke-width="2.6" opacity=".75"/>

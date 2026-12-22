@@ -97,11 +97,11 @@ def sihua(cx, cy):
          star4(cx, cy, 16, sw=2.6, fill=GOLD_HI)]
     for k in range(4):
         a = math.radians(-90 + k * 90)
-        x1, y1 = cx + 46 * math.cos(a), cy + 46 * math.sin(a)
-        x2, y2 = cx + 94 * math.cos(a), cy + 94 * math.sin(a)
+        x1, y1 = cx + 42 * math.cos(a), cy + 42 * math.sin(a)
+        x2, y2 = cx + 84 * math.cos(a), cy + 84 * math.sin(a)
         s.append(_line(round(x1, 1), round(y1, 1), round(x2, 1), round(y2, 1), 4))
-        x, y = cx + 118 * math.cos(a), cy + 118 * math.sin(a)
-        s.append(f'<rect x="{x-20:.1f}" y="{y-20:.1f}" width="40" height="40" fill="none" '
+        x, y = cx + 102 * math.cos(a), cy + 102 * math.sin(a)
+        s.append(f'<rect x="{x-17:.1f}" y="{y-17:.1f}" width="34" height="34" fill="none" '
                  f'stroke="url(#g)" stroke-width="4" transform="rotate(45 {x:.1f} {y:.1f})"/>')
     return '\n'.join(s)
 
