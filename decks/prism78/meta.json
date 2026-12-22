@@ -1,6 +1,6 @@
 {
   "id": "prism78",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "猫卡",
   "tags": [
     "塔罗",
@@ -14,5 +14,5 @@
   "attribution": "猫卡原创几何插画与中文牌义，采用传统塔罗意象，由生成式 AI 辅助设计和编写绘图程序。字形采用 Noto Serif CJK SC。",
   "minAppVersion": "3.0.5",
   "order": 80,
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

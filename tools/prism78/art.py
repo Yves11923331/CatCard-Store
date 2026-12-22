@@ -78,7 +78,27 @@ def at(fn, x, y, z=1, a=0, flip=False, *args):
 
 
 def sky(col):
-    rect(0, 0, 360, 470, col)
+    # 天顶向地平线过渡，保留风景和人物的硬边。
+    zenith, horizon = {
+        I: ("#0A1332", "#343D76"),
+        N: ("#182658", "#4860A4"),
+        B: ("#203B9A", "#659DFF"),
+        A: ("#62C9D3", "#D8F4D9"),
+        Q: ("#9B8EE8", "#FAD5DB"),
+        V: ("#97D8B1", "#FFF1A8"),
+        L: ("#86BBF1", "#E6F9E5"),
+        Y: ("#FFCE48", "#FFF1A5"),
+        O: ("#E94F31", "#FFD673"),
+        F: ("#FDA764", "#FFE3A9"),
+        P: ("#F37C88", "#FFDCAD"),
+        J: ("#0B424F", "#218684"),
+    }.get(col, (shade(col, 0.14), light(col, 0.26)))
+    add(
+        f'<defs><linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">'
+        f'<stop stop-color="{zenith}"/><stop offset=".44" stop-color="{col}"/>'
+        f'<stop offset=".82" stop-color="{horizon}"/></linearGradient></defs>'
+    )
+    rect(0, 0, 360, 470, "url(#sky)")
 
 
 def sparkle(x, y, r, f=W, a=0):
@@ -119,6 +139,16 @@ def sun(x, y, r, f=G, ray=None, n=16):
             end()
     c(x, y, r, f)
     if r > 34:
+        if r >= 48:
+            # 日轮内沿的长短金刻度。与封面共用的小日轮不加纹。
+            for i in range(48):
+                g(x, y, r / 100, i * 7.5)
+                l(
+                    "M0 -89V-83" if i % 4 == 0 else "M0 -89V-87",
+                    light(f, 0.74) if f != W else light(G, 0.35),
+                    1.13 if i % 4 else 1.7,
+                )
+                end()
         c(x, y, r * 0.917, "none", light(f) if f != W else Y, 1.4)
         c(x, y, r * 0.96, "none", light(f, 0.65) if f != W else G, 0.9)
 
@@ -150,6 +180,8 @@ def cloud(x, y, z=1, f=W, flip=False):
     g(x, y, z, 0, flip)
     p("M-80 0Q-72 -12 -42 -10C-38 -30 -19 -33 -7 -28C6 -74 72 -59 66 -19Q91 -21 96 0Z", f)
     p("M-80 0Q-60 -7 -28 -5Q15 -4 22 -24Q55 -13 77 -10L96 0Z", blend(f, L, 0.25))
+    l("M-31 -16Q-24 -28 -6 -24M-3 -19Q4 -53 36 -50Q55 -48 61 -31", blend(f, L, 0.42), 1.55)
+    l("M-32 -3H24M48 -7H68", f, 2.1)
     rect(-106, 7, 90, 3.8, f, 2)
     rect(6, 7, 36, 3, f, 1.5)
     end()
@@ -162,6 +194,10 @@ def mountains(y=300, far=L, near=B, snow=W):
     poly(near, 260, -102, 259, -67, 289, -29, 260, -40, 307, 47, 380, 10)
     poly(blend(far, near, 0.38), 151, -130, 123, -46, 140, -66, 138, -16, 164, -62, 80, 32)
     poly(blend(far, near, 0.55), 46, -46, 27, 17, 48, -10, 121, 33)
+    # 峰脊由朝向不同的折面相接。
+    p("M151 -130L88 -8L122 -34L100 -7L144 -72Z M260 -102L224 -26L242 -35L251 -21Z", light(far, 0.26))
+    p("M179 -86L218 -39L218 -4L204 -18L208 -41Z M260 -102L296 -70L335 -12L283 -51Z", blend(far, near, 0.62))
+    l("M65 -23L81 -16L97 -36M318 -42L339 -22", light(far, 0.42), 1.6)
     if snow:
         poly(snow, 117, -77, 151, -130, 185, -84, 155, -96, 149, -81, 143, -97)
         poly(snow, 231, -59, 260, -102, 291, -75, 264, -85, 263, -70, 252, -78)
@@ -204,6 +240,14 @@ def water(y, col=B, glint=A):
         g(0, y + 42 + i * 56)
         l("M-5 15Q30 -8 75 4T186 2T297 -7T388 -10", light(col, 0.21), 2.2)
         end()
+    g(0, y)
+    p("M0 0H360V6L264 4L278 6L157 5L192 3L36 6L62 4H0Z", blend(col, glint, 0.38))
+    for dx, dy in [(10, 41), (122, 21), (210, 51), (44, 106), (255, 113)]:
+        g(dx, dy)
+        p("M0 0L21 -3H39L20 0L33 1L13 3L15 0Z", blend(col, glint, 0.35))
+        l("M35 3H42M51 0H63", glint, 1.35)
+        end()
+    end()
     for x, h in [(74, 14), (268, 83), (106, 65)]:
         sparkle(x, y + h, 5, W)
 
@@ -220,6 +264,8 @@ def leaf(x, y, h, a, f=J, line=None):
     p("M0 0Q-6 -26 0 -60Q24 -22 0 0", light(f, 0.17))
     if line or h >= 37:
         l("M0 0Q-4 -24 -1 -48", line or light(f, 0.5), 1.6)
+        if h >= 45:
+            l("M-1 -11L-10 -22M-2 -21L-10 -32M-2 -31L-8 -40M-1 -16L7 -25M-2 -26L8 -37", line or light(f, 0.39), 1.02)
     end()
 
 
@@ -244,16 +290,23 @@ def bloom(x, y, z=1, f=W, heart=G, n=6):
     for i in range(n):
         g(0, 0, 1, 360 * i / n)
         oval(0, -11, 7, 12, f)
+        p("M0 -22Q6 -20 6 -12L3 -8L0 -13Z", blend(f, heart, 0.24))
         l("M0 -8V-14", blend(f, heart, 0.6), 1.55)
         end()
     c(0, 0, 7, heart)
     c(-1, -1, 3.7, light(heart, 0.45))
+    for j in range(n):
+        g(0, 0, 1, 360 * (j + 0.5) / n)
+        c(0, -5.4, 0.96, shade(heart, 0.36))
+        end()
     end()
 
 
 def rose(x, y, z=1, f=R):
     g(x, y, z)
     c(0, 0, 17, f)
+    p("M-16 -1Q-22 -16 -5 -15Q2 -23 12 -13Q23 -9 14 5L3 -7Z", f)
+    p("M-12 8Q-11 -4 0 -6L-6 1L3 5Q-5 7 -12 8Z", shade(f, 0.15))
     p("M-16 0C-8 22 17 10 16 -9C24 7 6 22 -9 14Z", shade(f))
     l("M-14 -4C-8 -17 13 -10 8 0C3 10 -7 5 -4 0M-13 9Q-14 -7 4 -8M-5 15Q12 11 15 -4", light(f, 0.7), 2.3)
     end()
@@ -268,6 +321,11 @@ def bird(x, y, z=1, f=I, a=0):
 def castle(x, y, z=1, f=N, h=R):
     g(x, y, z)
     rect(-47, -38, 94, 58, f)
+    for x in range(-44, 42, 11):
+        rect(x, -43, 7, 6, f)
+    rect(-46, -34, 91, 3, light(f, 0.29))
+    for x in (-22, 16):
+        rect(x, -22, 4, 10, light(f, 0.57), 2)
     for a, b in [(-40, -63), (31, -55), (0, -86)]:
         rect(a - 12, b, 24, 67, f)
         poly(h, a - 17, b, a, b - 29, a + 17, b)
@@ -276,6 +334,8 @@ def castle(x, y, z=1, f=N, h=R):
         rect(a - 3, b + 9, 6, 14, W, 3)
         rect(a - 10, b + 2, 20, 2, G)
     rect(-8, -16, 16, 36, I, 8)
+    l("M-11 20V-7C-11 -24 11 -24 11 -7V20", light(f, 0.36), 1.9)
+    l("M-52 -61H-28M19 -53H43M-12 -84H12", light(h, 0.26), 2)
     l("M0 -113V-137", I, 2)
     poly(R, 0, -136, 22, -131, 0, -125)
     end()
@@ -289,9 +349,15 @@ def coin(x, y, z=1, a=0):
     c(0, 0, 37.5, G)
     c(0, 0, 31, Y, O, 2)
     # 镜面在左上受光。弧边与星形分开，缩小后仍然能读出五角。
-    p("M-29 6A29.6 29.6 0 0 1 6 -29Z", light(Y, .57))
+    p("M-29 6A29.6 29.6 0 0 1 6 -29Z", light(Y, 0.57))
     p("M29 -6A29.6 29.6 0 0 1 -6 29Z", G)
     l("M21 14Q17 21 11 23", Y, 1.5)
+    for j in range(5):
+        g(0, 0, 1, j * 72)
+        p("M0 -28L6 -15L0 -20L-6 -15Z", light(G, 0.29))
+        p("M0 -28V-20L6 -15Z", G)
+        p("M0 22L4 26L0 29L-4 26Z", light(Y, 0.76))
+        end()
     for i in range(24):
         g(0, 0, 1, i * 15)
         c(0, -34.5, 1.25, W if i % 2 == 0 else O)
@@ -322,8 +388,11 @@ def cup(x, y, z=1, a=0, flip=False):
     p("M-33 -31H33Q31 3 5 10V25Q6 29 24 31L26 36H-26L-24 31Q-6 29 -5 25V10Q-31 4 -33 -31", G, I, 2.4)
     p("M-27 -23H0V5Q-21 1 -27 -23", Y)
     p("M28 -22Q24 1 7 4Q17 -4 18 -22", O)
-    p("M-25 -22L-15 -22L-21 -15Z M-15 -4L-5 -21H3L-8 -1Z", light(Y, .51))
+    p("M-25 -22L-15 -22L-21 -15Z M-15 -4L-5 -21H3L-8 -1Z", light(Y, 0.51))
+    rect(-35.8, -35.2, 71.6, 9, I, 3.2)
     rect(-35, -34, 70, 7, W, 3)
+    rect(-30.5, -32.6, 61, 2.5, O, 1.2)
+    rect(-27, -32.6, 23, 1.2, Y, 0.6)
     p("M-34 -29H34L31 -27H-31Z", Y)
     rect(-31, -28, 62, 3, O)
     l("M-24 -20Q-19 -5 -12 -3M-3 11V25Q-4 30 -18 33", W, 1.9)
@@ -337,6 +406,13 @@ def cup(x, y, z=1, a=0, flip=False):
     p("M5 11L5 25L17 30L1 27Z", O)
     l("M-21 31H-5", W, 1.7)
     rect(-22, 32, 44, 2, O)
+    for side in (False, True):
+        g(0, 0, 1, 0, side)
+        p("M13 -9L22 -11L16 -6Z M8 2L12 -6L15 -4Z", light(Y, 0.72))
+        l("M7 7Q22 3 27 -8", R, 1.2)
+        l("M8 29L16 30", Y, 1.35)
+        end()
+    l("M-4 8H4M-4 24H4", D, 1.35)
     end()
 
 
@@ -349,13 +425,21 @@ def sword(x, y, z=1, a=0, h=150):
     l(f"M1 30V{60-h}", U, 1.2)
     # 同一切面在不同长度的剑上与剑尖保持距离。
     l(f"M-6 26V{51-h}", "#F8FDFF", 2)
-    poly("#F8FDFF", -8, 94-h, 8, 78-h, 8, 72-h, -8, 88-h)
+    p(f"M0 {35-h}L8 {54-h}L0 {65-h}Z", light(L, 0.38))
+    p("M0 24L-5 10L0 -10L5 10Z", U)
+    p("M0 20L-3 10L0 1V20Z", W)
+    l("M0 14V9M-7 21L-4 25M7 21L4 25", B, 1.1)
+    poly("#F8FDFF", -8, 94 - h, 8, 78 - h, 8, 72 - h, -8, 88 - h)
     rect(-3, 34, 6, 36, D, 2)
     for yy in range(42, 65, 6):
         l(f"M-3 {yy}l6 -3", G, 1.7)
     p("M-31 39L-28 25L0 30L28 25L31 39L0 37Z", G, I, 2)
     p("M-29 37L-15 34L-6 36Z M29 37L15 34L6 36Z", O)
     l("M-25 29L0 34L25 29", Y, 2.2)
+    for j in (-24, 24):
+        c(j, 32.5, 3, D)
+        c(j - 0.4, 31.9, 1.4, W)
+    l("M-17 31L-13 31.6M13 31.6L17 31", W, 1.45)
     c(0, 33, 7, B, I, 2)
     jewel(0, 33, 3.5, W)
     c(0, 70, 7, G, I, 2)
@@ -384,6 +468,11 @@ def wand(x, y, z=1, a=0, h=188):
     leaf(1, -2, 18, 14, M)
     l("M-4 41L-13 36M4 27L11 21M1 -2L4 -13", V, 1.12)
     l("M-3 -2Q-2 -5 1 -4", W, 1.38)
+    l("M-4 49L-14 44L-18 39M5 31L14 26", D, 1.7)
+    leaf(-10, 45, 14, -100, M, W)
+    p(f"M2 61L4 50L3 {h*.65-5}L1 {h*.45}Z", R)
+    l(f"M-2 {h-38}l3 -6l2 3M-1 {h-29}l3 -5", G, 1.4)
+    c(0.1, h - 2, 2.2, Y)
     end()
     end()
 
@@ -418,11 +507,52 @@ def wing(x, y, z=1, a=0, f=W, f2=L, flip=False):
     )
     p("M0 14Q-39 13 -81 -26Q-61 7 -39 15L-75 10Q-52 29 -21 32L-39 39L0 42Z", f2)
     l("M-32 6Q-75 -6 -135 -67M-51 8Q-89 2 -127 -31M-41 24Q-71 22 -99 7", light(f2, 0.33), 2.1)
+    # 初级飞羽顺着长翼铺开，覆羽在根部成列。
+    high = light(f, 0.47)
+    p("M-148 -79Q-123 -58 -113 -39L-133 -54Z M-139 -38L-104 -19L-121 -24Z M-114 0L-83 11L-99 10Z", high)
+    l("M-113 -38Q-101 -20 -78 -11M-100 -4Q-87 3 -76 5M-81 19L-61 25M-65 39L-43 44", high, 1.24)
+    for dx, dy, angle in [(-26, 18, 26), (-39, 11, 35), (-52, 2, 46), (-27, 30, 7), (-40, 26, 13), (-52, 21, 22)]:
+        g(dx, dy, 1, angle)
+        p("M0 0Q-5 7 -18 1Q-8 -2 0 0", blend(f, f2, 0.37))
+        l("M-14 1L-5 1", high, 1)
+        end()
     end()
 
 
 # 侧脸以眼睛附近为中心，默认向右
-def head(x, y, z=1, a=0, hair=I, skin=F, flip=False, style="wave", neck=True):
+def profile_neck(x, y, z, a, flip, skin, neck):
+    """下颌随头转动，颈根固定在肩上。neck 可指定领口中心、左右半宽及前缘深度。"""
+    sign = -1 if flip else 1
+    t = radians(sign * a)
+
+    def jaw(u, v):
+        return u * cos(t) - v * sin(t), v * cos(t) + u * sin(t)
+
+    def pt(xy):
+        return f"{xy[0]:.3f} {xy[1]:.3f}"
+
+    if neck is True:
+        center, shoulder, half, depth = -5 - 0.28 * a * sign, 31, 13, 9
+    else:
+        cx, cy, width, drop = neck
+        center, shoulder = sign * (cx - x) / z, (cy - y) / z
+        half, depth = width / z, drop / z
+    rear, front = center - half, center + half
+    # 枕骨至肩的外缘稍向外张，喉部在下巴后方向内收。
+    nape, throat = jaw(-17, 5), jaw(6, 18)
+    rear_curve = f"Q{pt(jaw(-13, 16))} {rear+3} {shoulder-6} Q{rear+2} {shoulder-2} {rear} {shoulder}"
+    front_curve = f"Q{front-4} {shoulder-4} {pt(throat)}"
+    base = f"Q{center-2} {shoulder+depth*1.72} {front} {shoulder}"
+    g(x, y, z, 0, flip)
+    p(f"M{pt(nape)} {rear_curve} {base} {front_curve} Z", skin)
+    low = blend(skin, E, 0.46)
+    p(f"M{pt(jaw(-11,4))} Q{pt(jaw(-6,18))} {front} {shoulder} {front_curve} Z", low)
+    if depth > 3:
+        l(f"M{rear+3} {shoulder} Q{rear+5} {shoulder+2} {center-2} {shoulder+depth*.50}", light(skin, 0.33), 1.25)
+    end()
+
+
+def head(x, y, z=1, a=0, hair=I, skin=F, flip=False, style="wave", neck=True, gaze=None):
     g(x, y, z, a, flip)
     low = blend(skin, E, 0.45)
     glow = light(skin, 0.48)
@@ -436,11 +566,12 @@ def head(x, y, z=1, a=0, hair=I, skin=F, flip=False, style="wave", neck=True):
         l("M-37 -9L-17 -36", G, 4)
         jewel(-36, -14, 4.2, R)
     if neck:
-        p("M-15 4L-20 32L4 43L9 16Z", skin)
-        p("M-15 4Q-9 24 6 33L9 16Z", low)
+        end()
+        profile_neck(x, y, z, a, flip, skin, neck)
+        g(x, y, z, a, flip)
     p("M-23 -17Q-5 -43 21 -20Q24 -13 24 -5L30 5Q31 7 24 8L23 12L24 15L22 18Q22 28 11 26Q-1 24 -16 7Z", skin)
     p("M-18 -9L-8 3Q-3 15 10 26Q-7 22 -16 9Z", low)
-    p("M-15 19C-28 18 -42 -1 -32 -23C-24 -44 14 -44 26 -21Q11 -13 -6 -7L-11 6Z", hair)
+    p("M-15 14C-28 10 -42 -1 -32 -23C-24 -44 14 -44 26 -21Q11 -13 -6 -7L-11 6Z", hair)
     if style in ("wave", "long"):
         p("M24 -21C5 -57 -23 -40 -46 -27Q-56 -22 -74 -26Q-61 -6 -37 -15Q-57 6 -73 3Q-43 26 -16 -3Z", hair)
         l("M-60 -20C-24 -11 -17 -52 14 -29M-59 5C-34 7 -14 -35 19 -24", shine, 1.65)
@@ -448,24 +579,43 @@ def head(x, y, z=1, a=0, hair=I, skin=F, flip=False, style="wave", neck=True):
     else:
         l("M-30 -12Q-21 -38 11 -29M-23 -6Q-10 -25 6 -24", shine, 1.7)
     p("M5 -30Q-18 -23 -17 3Q-15 -15 5 -19Z", shine)
+    # 太阳穴、鬓角和颊骨保留同一侧的亮边。
+    p("M-5 -10Q3 -17 21 -20L22 -15Q8 -16 -5 -10Z", blend(skin, E, 0.20))
+    l("M-23 -3Q-21 -12 -13 -19M-26 -8L-24 -15", light(hair, 0.36), 1.15)
+    p("M10 24Q14 25 21 19Q19 26 10 24Z", glow)
+    if style in ("wave", "long"):
+        l("M-40 -19Q-23 -31 -17 -32M-46 6Q-33 4 -20 -11", light(hair, 0.32), 1.24)
     c(-11, 3, 6, skin)
     l("M-14 3Q-10 -1 -9 5", low, 1.3)
     c(-12, 10, 3, G)
     c(-12, 10, 1.4, W)
+    l("M-12 12L-12 15", G, 1.2)
     jewel(-12, 16, 2.4, G)
     p("M5 -5Q15 -11 21 -6Q15 -7 6 -3Z", I)
-    p("M5 -2Q14 2 21 0Q16 5 11 3L6 4L9 2Z", I)
+    if gaze is None:
+        p("M5 -2Q14 2 21 0Q16 5 11 3L6 4L9 2Z", I)
+    else:
+        p("M6 1Q11 -4 21 -1Q19 6 6 1Z", W)
+        c(16.2, 0.65 + gaze, 2.77, I)
+        c(16.9, -0.12 + gaze, 0.83, W)
+        p("M5 0Q10 -5 22 -1Q14 -2 7 2L3 -1Z", I)
+        l("M9 4Q13 6 17 4", low, 0.88)
     p("M10 6Q13 10 3 10Q-4 9 3 6Z", blend(skin, R, 0.29))
     p("M17 13L20 11L24 12L22 15Z", D)
     l("M24 -2L28 5", glow, 1.3)
     end()
 
 
-def face(x, y, z=1, hair=I, skin=F, beard=False):
+def face(x, y, z=1, hair=I, skin=F, beard=False, alert=False, neckline=None):
     g(x, y, z)
     low = blend(skin, E, 0.45)
-    rect(-12, 8, 24, 32, skin)
-    p("M-12 9H12V34L-12 24Z", low)
+    # 下巴前置，颈侧渐收后沿斜方肌展开，衣领与肩线共用同一基准。
+    base = 35 if neckline is None else (neckline - y) / z
+    p(f"M-11 12 Q-9 {base-4} -12.7 {base+.5} Q0 {base+16} 12.7 {base+.5} Q9 {base-4} 11 12Z", skin)
+    p(f"M-10 18Q-9 25 0 31L11.14 {base-1.6}Q9 25 11 15Z", low)
+    if neckline is not None:
+        l(f"M-12.5 {base+1} Q0 {base+15} 12.5 {base+1}", G, 1.85)
+        l(f"M-10 {base+1} Q-6 {base+4.8} -2 {base+5.4}", light(skin, 0.48), 1.1)
     p("M-28 7C-45 -53 42 -56 28 7Q0 41 -28 7", hair)
     l("M-26 -16Q-15 -35 1 -31M27 -17Q15 -33 8 -31", light(hair, 0.24), 1.7)
     p("M-24 -13Q-5 -14 0 -23Q11 -12 24 -14L22 8Q18 22 0 29Q-18 22 -22 8Z", skin)
@@ -474,19 +624,32 @@ def face(x, y, z=1, hair=I, skin=F, beard=False):
         g(0, 0, 1, 0, d < 0)
         oval(24, 5, 3.8, 5.4, skin)
         p("M4 -4Q11 -10 20 -5Q15 -6 5 -2Z", I)
-        p("M5 0Q12 4 21 -1L17 4Q11 6 5 0Z", I)
+        if alert:
+            p("M5 1Q11 -5 20 0Q14 7 5 1Z", W)
+            c(12, 0.7, 3.15, I)
+            c(11, -0.3, 0.96, W)
+            p("M4 1Q10 -5 21 -1L19 1Q11 -2 4 2Z", I)
+            l("M8 4Q12 6 17 4", low, 1)
+        else:
+            p("M5 0Q12 4 21 -1L17 4Q11 6 5 0Z", I)
+        l("M16 16L20 10", light(skin, 0.37), 1.1)
+        l("M23 5Q26 1 26 6", low, 1.2)
         if not beard:
             oval(15, 8, 5.5, 2.6, blend(skin, R, 0.31))
         end()
     poly(low, 1, 1, -3, 11, 3, 11)
+    l("M1 2L2 8", light(skin, 0.44), 1.1)
     if beard:
         p("M-24 4Q-15 23 0 12Q15 23 24 4Q27 35 0 56Q-27 35 -24 4", hair)
         l("M-16 20Q-11 34 -2 44M16 20Q13 32 5 38M-3 26L0 40", light(hair, 0.32), 1.45)
+        h2 = light(hair, 0.23) if hair != W else "#DDAC73"
+        p("M-22 11Q-16 19 -2 13L-11 19ZM22 11Q16 19 2 13L11 19Z", h2)
+        l("M-21 18Q-15 38 0 50M20 21Q16 35 9 40M-4 24L0 35M5 24L3 41", h2, 1.1)
     p("M-6 16L-2 15L0 16L2 15L6 16Q0 22 -6 16", D if not beard else F)
     end()
 
 
-def arm(x, y, ex, ey, hx, hy, col, skin=F, w=28, *, open_hand=False):
+def arm(x, y, ex, ey, hx, hy, col, skin=F, w=28, *, open_hand=False, mirror_hand=False):
     # 默认画到腕部，人物握持时按“手腕、器物、手指”的顺序分层。
     # 空手时，掌指沿前臂轴线伸出。
     def axis(x1, y1, x2, y2):
@@ -510,11 +673,14 @@ def arm(x, y, ex, ey, hx, hy, col, skin=F, w=28, *, open_hand=False):
         p(f"M-13 5Q-4 14 {q} 4V13Q-9 24 -13 5Z", shade(col, 0.23))
         rect(q - 5, -12, 5, 25, G)
         rect(q - 9, -12, 1.5, 26, light(G, 0.8))
+        l(f"M{q-12} -7Q{q-19} -6 -6 -7", light(col, 0.30), 1.22)
+        for t in (-6, 0, 6):
+            c(q - 2.6, t, 1.3, Y if t else O)
     else:
         c(0, 0, 9, skin)
     c(s, 0, 5.1, skin)
     if open_hand:
-        fingers(s, 0, skin=skin)
+        fingers(s, 0, a=180 if mirror_hand else 0, skin=skin, flip=mirror_hand)
     end()
 
 
@@ -531,11 +697,19 @@ def robe(x, y, z=1, col=B, shadow=N, accent=W, flip=False):
     l("M-23 17L0 52L24 15", Y, 2)
     jewel(0, 43, 11, R)
     p("M-50 86L39 79L47 94L-49 105Z", G)
+    p("M-34 5L-7 43L-19 31L-40 12Z M36 9L19 38L10 47L31 6Z", light(accent, 0.40))
+    l("M-25 28L-5 63M24 30L6 61", shade(G, 0.15), 1.15)
+    p("M-21 106L-6 103L-12 147L-18 131L-29 177Z", shade(col, 0.12))
+    p("M20 111L64 201L46 176L29 151Z", light(shadow, 0.10))
     l("M-47 89L38 82M-44 101L40 92", Y, 2.25)
     g(-4, 92, 1, -6)
     jewel(0, 0, 7, D)
     c(-13, 0, 1.8, W)
     c(13, 0, 1.8, W)
+    for d in (-1, 1):
+        l(f"M{d*19} -1h{d*13}", O, 1.27)
+        for dx in (22, 28):
+            c(d * dx, 2, 1.2, W)
     end()
     p("M-24 102L-14 102L-41 242H-65Z", accent)
     l("M-21 103Q-35 179 -53 239", G, 2.1)
@@ -559,6 +733,9 @@ def throne(x, y, z=1, col=N, detail=G):
         rect(70, 177, 49, 135, detail, 8)
         rect(80, 189, 29, 123, col, 7)
         rect(85, 199, 3, 111, light(col, 0.41), 1)
+        p("M75 18L92 37V53L75 38Z M75 126L92 139V173L87 155Z", light(col, 0.17))
+        l("M73 184H115M75 188V270M93 195H102L105 201V238", light(detail, 0.48), 1.2)
+        jewel(94, 216, 5.2, detail)
         end()
     end()
 
@@ -609,12 +786,18 @@ def raydisk(x, y, r, f, second):
 def grip(x, y, z=1, a=0, skin=K, flip=False):
     g(x, y, z, a, flip)
     low = blend(skin, E, 0.55)
-    p("M-11 0Q-11 -9 -1 -11Q10 -13 10 -5L9 6Q9 12 2 12L-5 10Z", low)
+    p("M-11 2Q-14 -11 -4 -11L5 -10Q12 -9 10 -4L9 7Q8 13 1 11.6L-5 10Q-9 9 -11 2Z", low)
+    # 四指绕过握柄，拇指斜覆在食指上方。小指单独收窄。
     for j in range(4):
-        rect(-8 + j*0.44, -8.7 + j*5.0, 18 - j*0.84, 4.5, skin, 2.24)
-    p("M-11 3Q-15 -6 -6 -11L3 -10Q8 -5 3 -5L-2 -6L-6 2Z", skin)
-    l("M-6 0L-2 -6L3 -5", low, 1.0)
-    l("M4 -7L7 -7M5 -2L7 -2M4 3L6 3", light(skin, 0.46), 0.85)
+        g(-7.7 + j * 0.47, -7 + j * 5, 1, 4 - j * 2.7)
+        w = (17.85, 17.92, 16.91, 15.25)[j]
+        p(f"M0 -1Q5 -2.4 {w-2.6} -2.19C{w+1.6} -2 {w+.5} 2 {w-2.25} 2.16Q5 2.35 0 2Z", skin)
+        p(f"M{w-5.2} -1.32q4.55 -.63 3.88 1.11q-.25 1 -3.58 .77Z", light(skin, 0.42))
+        l(f"M{6-j*.18} -1l-.5 1.56", blend(skin, E, 0.31), 0.83)
+        end()
+    p("M-9 4.7Q-15 -5.3 -7.5 -10Q-3 -12.2 4 -9Q8 -6 4 -5L-2 -6L-5 1Q-6 3.6 -9 4.7Z", skin)
+    l("M-7 2Q-5 0 -2 -6L4 -5", low, 1.06)
+    l("M-7 -8L-3 -9M1 -8L3 -7", light(skin, 0.52), 1)
     end()
 
 
@@ -622,17 +805,26 @@ def palm(x, y, z=1, a=0, skin=F, flip=False):
     """托起圆球、星币或杯座，定位点在器物底缘中央。"""
     g(x, y, z, a, flip)
     low = blend(skin, E, 0.51)
-    p("M-23 9L-14 -5Q-7 -15 -4 -10L-8 -3L5 -1L19 -6Q25 -7 21 -2L13 5L2 10L-12 12L-17 16Z", skin)
-    p("M-17 11L-6 8Q9 8 21 -2Q18 5 2 11L-12 13L-17 16Z", low)
-    l("M-7 3L6 3L19 -2M-14 0L-9 -3M-4 6L5 6L13 3", low, 1.15)
+    p(
+        "M-20 8Q-19 2 -14 -5Q-6 -15 -3.6 -10.3Q-3 -9 -7.2 -3.4Q1 -.2 6 -1.8L17 -6.5Q21 -7.2 20.6 -4.7Q25 -5 22 -1L18 2Q19 3 16 5.2Q8 11 1 11L-12 12Q-21 17 -20 8Z",
+        skin,
+    )
+    p("M-17 11L-6 8Q9 8 21 -1Q18 5 2 11L-12 13Q-16 13 -17 11Z", low)
+    l("M-13 1Q-11 -1 -7 -3M-5 2Q4 4 20 -4.2M-2 5Q6 6 18 1.5", low, 1.04)
+    l("M-8 -7L-6 -9M13 -3L16 -4", light(skin, 0.43), 1.08)
     end()
 
 
 def fingers(x, y, z=1, a=0, skin=F, flip=False):
     """舒展的手，从腕部沿局部横轴向右。"""
     g(x, y, z, a, flip)
-    low = blend(skin, E, 0.54)
-    p("M-3 -5Q0 -6 7 -11L14 -13Q18 -12 14 -9L10 -6L24 -7Q28 -6 25 -3L29 -3Q32 -1 29 0L26 1Q30 4 26 4L21 5Q24 7 20 8L6 7L-3 5Z", skin)
-    l("M10 -6L6 -3M13 -3L25 -3M13 1H26M12 4H21", low, 1.05)
-    p("M1 3L11 6L22 6L20 8L5 7Z", blend(skin, E, 0.29))
+    low = blend(skin, E, 0.57) if skin != I else N
+    p(
+        "M-3 -4Q1 -5 6 -10L12.5 -13.1C16.1 -14.5 17 -11.9 14.5 -10L9 -6L23.5 -7.3Q28 -7.4 25.8 -3.55L29 -3Q32.5 -.55 28 .71L26.3 1Q29 4 25.5 4.79L21 5Q24 7.7 19 8.3L9 8Q1 7 -3 4.5Z",
+        skin,
+    )
+    l("M9 -6L6 -3M12 -2.2L25.4 -3.58M13 1.24L26 1M11 4.15L21 5", low, 1.03)
+    if skin != I:
+        p("M1 3.1Q7 7 20 7L19 8.3L8 7.9L1 5.8Z", blend(skin, E, 0.27))
+        l("M20 -5.3L23.8 -5.65M24 -1.3L27.7 -1.33M22.4 2.7L24.8 2.67", light(skin, 0.43), 0.94)
     end()

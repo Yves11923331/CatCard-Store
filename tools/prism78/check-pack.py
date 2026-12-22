@@ -63,6 +63,7 @@ def check():
             filename = "_back.webp" if i < 0 else f"{i:02}.webp"
             raw = z.read(member)
             assert raw == (DECK / "faces" / filename).read_bytes(), filename
+            assert raw[12:16] == b"VP8L", f"{filename} 需要使用无损 WebP"
             im = decode(raw, "WEBP", (1080, 1620))
             hashes.add(hashlib.sha256(im.tobytes()).digest())
             if i < 0:

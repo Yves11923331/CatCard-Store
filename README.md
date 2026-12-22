@@ -43,13 +43,13 @@
 
 <img src="covers/prism78.jpg" width="128" align="right" alt="棱光塔罗封面，深蓝底上的日月和菱形星眼">
 
-**78 张 · 14.0 MiB · 1.1.0**　韦特体系 · 默认开启正逆位
+**78 张 · 19.1 MiB · 1.2.0**　韦特体系 · 默认开启正逆位
 
 愚者踏向崖边，隐者提灯照路，宝剑十的夜空下露出第一道晨光。全套用彩色几何插画重新构图，按猫卡的 2∶3 牌面排印中英文名称和编号。
 
 每张都有正位、逆位、感情、工作和双牌实战。78 个案例各读两次，第二张保持原来的方向，只翻转第一张，观察解读如何变化。
 
-[逐张查阅牌义](decks/prism78/README.md) · [下载 ZIP](https://yves11923331.github.io/CatCard-Store/packs/prism78/1.1.0.zip) · [绘制源文件](tools/prism78/)
+[逐张查阅牌义](decks/prism78/README.md) · [下载 ZIP](https://yves11923331.github.io/CatCard-Store/packs/prism78/1.2.0.zip) · [绘制源文件](tools/prism78/)
 
 <br clear="right">
 
