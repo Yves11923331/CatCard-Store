@@ -93,9 +93,10 @@ def main():
         cover = result.resize((480, 720), Image.Resampling.LANCZOS)
         cover.save(args.dest / 'covers' / (key+'.jpg'), quality=95, subsampling=0, optimize=True)
         if key == 'ziwei28':
-            face = tree.draw()
-            (deck / 'face.svg').write_text(face, encoding='utf-8')
-            raster(face).save(deck / 'faces/beidou.webp', quality=95, method=5)
+            faces = tree.draw_faces()
+            for name, face in faces.items():
+                (deck / ('face-' + name + '.svg')).write_text(face, encoding='utf-8')
+                raster(face).save(deck / 'faces' / (name + '.webp'), quality=95, method=5)
         print(key, result.size, flush=True)
 
 

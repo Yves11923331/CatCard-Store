@@ -81,7 +81,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/north.webp"
     },
     {
       "name": "天机",
@@ -118,7 +118,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/south.webp"
     },
     {
       "name": "太阳",
@@ -155,7 +155,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/sun.webp"
     },
     {
       "name": "武曲",
@@ -192,7 +192,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/north.webp"
     },
     {
       "name": "天同",
@@ -229,7 +229,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/south.webp"
     },
     {
       "name": "廉贞",
@@ -266,7 +266,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/north.webp"
     },
     {
       "name": "天府",
@@ -303,7 +303,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/south.webp"
     },
     {
       "name": "太阴",
@@ -340,7 +340,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/moon.webp"
     },
     {
       "name": "贪狼",
@@ -377,7 +377,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/north.webp"
     },
     {
       "name": "巨门",
@@ -414,7 +414,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/north.webp"
     },
     {
       "name": "天相",
@@ -451,7 +451,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/south.webp"
     },
     {
       "name": "天梁",
@@ -488,7 +488,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/south.webp"
     },
     {
       "name": "七杀",
@@ -525,7 +525,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/south.webp"
     },
     {
       "name": "破军",
@@ -562,7 +562,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/north.webp"
     },
     {
       "name": "左辅",
@@ -599,7 +599,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/aux.webp"
     },
     {
       "name": "右弼",
@@ -636,7 +636,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/aux.webp"
     },
     {
       "name": "文昌",
@@ -673,7 +673,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/aux.webp"
     },
     {
       "name": "文曲",
@@ -710,7 +710,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/aux.webp"
     },
     {
       "name": "天魁",
@@ -747,7 +747,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/aux.webp"
     },
     {
       "name": "天钺",
@@ -784,7 +784,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/aux.webp"
     },
     {
       "name": "擎羊",
@@ -821,7 +821,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/sha.webp"
     },
     {
       "name": "陀罗",
@@ -858,7 +858,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/sha.webp"
     },
     {
       "name": "火星",
@@ -895,7 +895,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/sha.webp"
     },
     {
       "name": "铃星",
@@ -932,7 +932,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/sha.webp"
     },
     {
       "name": "地空",
@@ -969,7 +969,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/sha.webp"
     },
     {
       "name": "地劫",
@@ -1006,7 +1006,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/sha.webp"
     },
     {
       "name": "禄存",
@@ -1043,7 +1043,7 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/coin.webp"
     },
     {
       "name": "天马",
@@ -1080,7 +1080,155 @@
       "imgX": 0,
       "imgY": 0,
       "imgFilter": "none",
-      "image": "assets/deckimg/ziwei28/beidou.webp"
+      "image": "assets/deckimg/ziwei28/comet.webp"
+    },
+    {
+      "name": "化禄",
+      "keyword": "增益 · 机缘",
+      "symbol": null,
+      "sym": null,
+      "kwWrap2": false,
+      "meaning": "【四化】\n\n【星性】\n化禄主增益、机缘与滋养。它像给一颗星添上粮草：所落之处更容易得到资源、好感和机会，也让人愿意分享、享受当下。它讲的是“顺”与“多”，不等于永远拥有。\n\n【高光】\n- 资源流入、人缘与贵人运增强。\n- 懂得奖赏自己，也愿意照顾别人。\n- 让计划更容易启动，做事有余裕。\n\n【阴影】\n- 贪多求全，容易安逸或过度享受。\n- 因顺遂而放松判断，被好处牵走。\n- 用付出换取认可，越给越想被看见。\n\n【问事】\n关系：更容易被喜欢、被照顾；留意用物质或讨好代替真实沟通。\n事业：机会多、合作顺；先定取舍，别因为“看起来都不错”而分散。\n财务：进项与周转较活；享受可以有，预算要有。\n身心：补养与休息的时机；别把放松变成放纵。\n\n【并看】\n与化权同抽，有资源也要有主导权，别只等机会；与化科同抽，名声带来更多资源，谨防包装过度；与化忌同抽，越在意越容易抓太紧，得失心会抵消顺遂。",
+      "nameVy": 40,
+      "nameH": "c",
+      "nameFs": 100,
+      "nameBg": "#0a0a0c",
+      "nameBgA": 0,
+      "nameFont": "song",
+      "nameBgStyle": "plain",
+      "kwVy": 60,
+      "kwH": "c",
+      "kwFs": 84,
+      "kwBg": "#0a0a0c",
+      "kwBgA": 0,
+      "kwFont": "kai",
+      "kwBgStyle": "plain",
+      "autoFit": true,
+      "nameWeight": 700,
+      "kwWeight": 500,
+      "nameOn": true,
+      "kwOn": true,
+      "faceBg": "#0a0a0c",
+      "faceTex": null,
+      "faceTexA": 45,
+      "nameColor": "#f2e8d5",
+      "kwColor": "#c8a96b",
+      "imgScale": 100,
+      "imgX": 0,
+      "imgY": 0,
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/sihua.webp"
+    },
+    {
+      "name": "化权",
+      "keyword": "掌控 · 决断",
+      "symbol": null,
+      "sym": null,
+      "kwWrap2": false,
+      "meaning": "【四化】\n\n【星性】\n化权主掌控、决断与推动。它像握住缰绳：让局面按自己的意志往前走，适合主持、管理和拍板；但也容易把“负责”变成“一切都得听我的”。\n\n【高光】\n- 决断、组织与执行，能在混乱中定方向。\n- 敢于担责，推动事情落地。\n- 有领导气度与扩张力。\n\n【阴影】\n- 强势控制、好胜，听不进不同意见。\n- 把速度和权力当成安全感。\n- 压得越紧，反弹越大，自己也累。\n\n【问事】\n关系：想要主导关系节奏；留意别把关心变成命令。\n事业：适合掌舵、谈判、管理与攻坚；权力要配授权和边界。\n财务：有扩张与配置的能力；别因自信而过度加杠杆。\n身心：压力与紧绷偏高；要留出放手和休息的时间。\n\n【并看】\n与化禄同抽，资源加执行，利于把机会做成结果；与化科同抽，权位要有声誉支撑，别只靠姿态；与化忌同抽，越想全控越容易内耗，先把可控与不可控分开。",
+      "nameVy": 40,
+      "nameH": "c",
+      "nameFs": 100,
+      "nameBg": "#0a0a0c",
+      "nameBgA": 0,
+      "nameFont": "song",
+      "nameBgStyle": "plain",
+      "kwVy": 60,
+      "kwH": "c",
+      "kwFs": 84,
+      "kwBg": "#0a0a0c",
+      "kwBgA": 0,
+      "kwFont": "kai",
+      "kwBgStyle": "plain",
+      "autoFit": true,
+      "nameWeight": 700,
+      "kwWeight": 500,
+      "nameOn": true,
+      "kwOn": true,
+      "faceBg": "#0a0a0c",
+      "faceTex": null,
+      "faceTexA": 45,
+      "nameColor": "#f2e8d5",
+      "kwColor": "#c8a96b",
+      "imgScale": 100,
+      "imgX": 0,
+      "imgY": 0,
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/sihua.webp"
+    },
+    {
+      "name": "化科",
+      "keyword": "名声 · 文采",
+      "symbol": null,
+      "sym": null,
+      "kwWrap2": false,
+      "meaning": "【四化】\n\n【星性】\n化科主名声、文采与体面。它像照见自己的光：让人被看见、被认可，重视表达、学习与礼仪；也提醒你，名声是别人眼中的样子。\n\n【高光】\n- 文采、学习、考试与表达能力。\n- 容易得到好名声、贵人提携与公开认可。\n- 重体面，懂得分寸与呈现。\n\n【阴影】\n- 爱面子、怕失分，为形象而活。\n- 重包装轻内容，被夸奖绑住。\n- 过度在意评价，反而不敢做真实的决定。\n\n【问事】\n关系：重视被欣赏与体面；别让“看起来好”代替真正的亲近。\n事业：适合文案、教育、公开表达与需要信誉的岗位；把内容做实。\n财务：靠专业和信誉带来回报；避免为面子消费。\n身心：情绪与评价绑定时容易起伏；留一块不必被看见的空间。\n\n【并看】\n与化禄同抽，名声可带来资源，先把口碑做实；与化权同抽，有舞台也要有担当，别只停在姿态；与化忌同抽，太在意评价会变成负担，先分清自己的标准与他人的目光。",
+      "nameVy": 40,
+      "nameH": "c",
+      "nameFs": 100,
+      "nameBg": "#0a0a0c",
+      "nameBgA": 0,
+      "nameFont": "song",
+      "nameBgStyle": "plain",
+      "kwVy": 60,
+      "kwH": "c",
+      "kwFs": 84,
+      "kwBg": "#0a0a0c",
+      "kwBgA": 0,
+      "kwFont": "kai",
+      "kwBgStyle": "plain",
+      "autoFit": true,
+      "nameWeight": 700,
+      "kwWeight": 500,
+      "nameOn": true,
+      "kwOn": true,
+      "faceBg": "#0a0a0c",
+      "faceTex": null,
+      "faceTexA": 45,
+      "nameColor": "#f2e8d5",
+      "kwColor": "#c8a96b",
+      "imgScale": 100,
+      "imgX": 0,
+      "imgY": 0,
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/sihua.webp"
+    },
+    {
+      "name": "化忌",
+      "keyword": "执着 · 牵绊",
+      "symbol": null,
+      "sym": null,
+      "kwWrap2": false,
+      "meaning": "【四化】\n\n【星性】\n化忌主在意、执着与牵绊。它像一根看不见的线：把注意力牢牢系在某个人或某件事上，让人放不下、反复想；它也逼人面对真正的课题。\n\n【高光】\n- 专注、负责与不轻易放弃。\n- 对重要的人事格外上心，记得细节。\n- 愿意面对问题，不逃避该还的账。\n\n【阴影】\n- 纠结、内耗、反复确认，越怕失去越抓得紧。\n- 把担心当成关心，变成控制或亏欠。\n- 困在原点太久，错过别的可能。\n\n【问事】\n关系：牵挂在心，容易多疑或反复确认；把在意说出来，别用试探。\n事业：对目标很执着，但要防卡在细节；先分清必须守的和可以放的。\n财务：容易为在意的人事物持续支出；先看清是责任还是恐惧。\n身心：睡眠与反复思虑要留意；写下担忧，给它一个出口。\n\n【并看】\n与化禄同抽，得失心会抵消顺遂，越放松越顺；与化权同抽，想掌控一切反而更累，先管好可控的部分；与化科同抽，太在意评价会变成压力，别用别人的眼光惩罚自己。",
+      "nameVy": 40,
+      "nameH": "c",
+      "nameFs": 100,
+      "nameBg": "#0a0a0c",
+      "nameBgA": 0,
+      "nameFont": "song",
+      "nameBgStyle": "plain",
+      "kwVy": 60,
+      "kwH": "c",
+      "kwFs": 84,
+      "kwBg": "#0a0a0c",
+      "kwBgA": 0,
+      "kwFont": "kai",
+      "kwBgStyle": "plain",
+      "autoFit": true,
+      "nameWeight": 700,
+      "kwWeight": 500,
+      "nameOn": true,
+      "kwOn": true,
+      "faceBg": "#0a0a0c",
+      "faceTex": null,
+      "faceTexA": 45,
+      "nameColor": "#f2e8d5",
+      "kwColor": "#c8a96b",
+      "imgScale": 100,
+      "imgX": 0,
+      "imgY": 0,
+      "imgFilter": "none",
+      "image": "assets/deckimg/ziwei28/sihua.webp"
     }
   ]
 }

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1620" viewBox="0 0 1080 1620">
+<title>紫薇星曜 · 禄马</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#9c7c46"/><stop offset=".35" stop-color="#e7c98a"/>
+<stop offset=".62" stop-color="#c9a35b"/><stop offset="1" stop-color="#a2834e"/>
+</linearGradient>
+<radialGradient id="bg" cx=".5" cy=".42" r=".75">
+<stop offset="0" stop-color="#101012"/><stop offset="1" stop-color="#060607"/>
+</radialGradient>
+<radialGradient id="halo" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#c9a35b" stop-opacity=".10"/>
+<stop offset=".55" stop-color="#c9a35b" stop-opacity=".045"/>
+<stop offset="1" stop-color="#c9a35b" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="soft" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#e7c98a" stop-opacity=".30"/>
+<stop offset="1" stop-color="#e7c98a" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1080" height="1620" fill="url(#bg)"/>
+<rect x="42" y="42" width="996" height="1536" rx="10" fill="none" stroke="url(#g)" stroke-width="5.2"/>
+<rect x="58" y="58" width="964" height="1504" rx="6" fill="none" stroke="#c9a35b" stroke-width="2.2" opacity=".62"/>
+<path d="M108 80H80V108" fill="none" stroke="url(#g)" stroke-width="4.5" stroke-linecap="square"/>
+<path d="M108 1540H80V1512" fill="none" stroke="url(#g)" stroke-width="4.5" stroke-linecap="square"/>
+<path d="M972 80H1000V108" fill="none" stroke="url(#g)" stroke-width="4.5" stroke-linecap="square"/>
+<path d="M972 1540H1000V1512" fill="none" stroke="url(#g)" stroke-width="4.5" stroke-linecap="square"/>
+<path d="M502.0 181.0 Q507.6 237.4 564.0 243.0 Q507.6 248.6 502.0 305.0 Q496.4 248.6 440.0 243.0 Q496.4 237.4 502.0 181.0Z" fill="#e7c98a" stroke="url(#g)" stroke-width="4.2" stroke-linejoin="round"/>
+<path d="M 30 34 Q 88 46 150 94" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity=".9" transform="translate(540 255)"/>
+<path d="M 18 50 Q 70 70 120 128" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity=".9" transform="translate(540 255)"/>
+<path d="M 4 66 Q 44 88 84 150" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity=".9" transform="translate(540 255)"/>
+<text x="540" y="468" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="58" font-weight="600" letter-spacing="8" fill="#e7c98a">禄马</text>
+<path d="M 200 1340 A 430 430 0 0 1 880 1340" fill="none" stroke="#c9a35b" stroke-width="2" opacity=".32"/>
+<line x1="410" y1="1440" x2="670" y2="1440" stroke="#c9a35b" stroke-width="2.6" opacity=".75"/>
+<circle cx="540" cy="1440" r="16" fill="none" stroke="#c9a35b" stroke-width="2" opacity=".8"/>
+<circle cx="540" cy="1440" r="7.5" fill="#e7c98a"/>
+</svg>

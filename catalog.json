@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "store": "猫卡牌组商店",
   "decks": [
     {
@@ -120,24 +120,25 @@
     {
       "id": "ziwei28",
       "name": "紫薇星曜",
-      "version": "1.2.2",
+      "version": "1.3.0",
       "author": "猫卡",
-      "summary": "紫微斗数十四主星、六吉、六煞与禄存、天马，共 28 张。黑底金线北斗牌背，环外 28 颗宿珠呼应二十八张牌；牌面以细线北斗与金环留白。每张牌都附有独立牌义。",
+      "summary": "紫微斗数十四主星（北斗六、南斗六、中天二）、六吉、六煞、禄存、天马与四化，共 32 张。黑底金线，牌面按星类分图：北斗、南斗、日、月、辅星、煞星、禄马、四化。每张牌都附有独立牌义。",
       "tags": [
         "紫微斗数",
         "星曜",
         "占卜",
-        "黑金北斗"
+        "黑金金线",
+        "四化"
       ],
       "order": 60,
-      "cardCount": 28,
-      "size": 277933,
-      "sha256": "16f66f2b170297ffe267e800d2ba9c53fe44dedcca373e9d0a3157ea5f086b5c",
+      "cardCount": 32,
+      "size": 555414,
+      "sha256": "d97d9b530671cb37503b62891d3a47183ad90e399d79800143034e7d92b3a79d",
       "cover": "covers/ziwei28.jpg",
-      "pack": "packs/ziwei28/1.2.2.zip",
+      "pack": "packs/ziwei28/1.3.0.zip",
       "minAppVersion": "3.0.5",
       "license": "牌义、排版和插画仅供个人非商业使用，其他用途须另获书面许可。",
-      "attribution": "本项目依据传统星性撰写牌义。牌背、牌面底图与封面均由本项目以自编程序绘制。星名与关键词由猫卡排印，未引入第三方插画。",
+      "attribution": "本项目依据传统星性撰写牌义。牌背、分组牌面与封面均由本项目以自编程序绘制。星名与关键词由猫卡排印，未引入第三方插画。",
       "thumbWebp": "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"
     },
     {
