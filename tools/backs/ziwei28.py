@@ -1,13 +1,50 @@
 # -*- coding: utf-8 -*-
-"""紫薇星曜牌背。黑底金线重工星盘：二十八宿自角宿起顺时针，四正位对四组之首。"""
+"""紫薇星曜牌背。黑底金线重工星盘：二十八宿自角宿起顺时针，四正位对四组之首。1.4.1 起金线提亮加粗，补珠点内框与双轨星轨。"""
 import math
+import re
 
-from goldline import GOLD, GOLD_HI, H, W, document
+from goldline import H, W
+
+# 牌背专用提亮版：牌面底图（tree.py）仍用 goldline 原有金线，只改牌背。
+GOLD = '#d9b36b'
+GOLD_HI = '#ffe6a9'
 
 # 二十八宿通行次序（四方各七宿，自角宿起）
 XIU = list('角亢氐房心尾箕斗牛女虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸')
 DIPPER = [(0, 0), (.18, 1.0), (1.16, 1.06), (1.38, .18),
           (2.38, .34), (3.2, .62), (4.24, .26)]
+
+
+def _document(title, body):
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+<title>{title}</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#b99353"/><stop offset=".35" stop-color="{GOLD_HI}"/>
+<stop offset=".62" stop-color="{GOLD}"/><stop offset="1" stop-color="#b79355"/>
+</linearGradient>
+<radialGradient id="bg" cx=".5" cy=".42" r=".75">
+<stop offset="0" stop-color="#1a1820"/><stop offset="1" stop-color="#08080c"/>
+</radialGradient>
+<radialGradient id="halo" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="{GOLD}" stop-opacity=".16"/>
+<stop offset=".55" stop-color="{GOLD}" stop-opacity=".07"/>
+<stop offset="1" stop-color="{GOLD}" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="soft" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="{GOLD_HI}" stop-opacity=".42"/>
+<stop offset="1" stop-color="{GOLD_HI}" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="{W}" height="{H}" fill="url(#bg)"/>
+{body}
+</svg>
+'''
+
+
+def _thicken(svg, factor=1.24):
+    return re.sub(r'stroke-width="([0-9]*\.?[0-9]+)"',
+                  lambda m: f'stroke-width="{float(m.group(1)) * factor:.2f}"', svg)
 
 
 def _star4(cx, cy, R, sw=3.2, fill='none', r=None, rot=0):
@@ -66,6 +103,20 @@ def _corners():
         f'<g transform="translate(80 {H-80}) scale(1 -1)">{g}</g>',
         f'<g transform="translate({W-80} {H-80}) scale(-1 -1)">{g}</g>',
     ))
+
+
+def _beaded_inner():
+    """内侧一圈珠点 + 细线，给外框补一层纹样。"""
+    s = [f'<rect x="74" y="74" width="{W-148}" height="{H-148}" rx="6" '
+         f'fill="none" stroke="{GOLD}" stroke-width="1.4" opacity=".52"/>']
+    step = 28
+    for x in range(118, W - 118 + 1, step):
+        s.append(_dot(x, 82, 2.2, GOLD, .55))
+        s.append(_dot(x, H - 82, 2.2, GOLD, .55))
+    for y in range(118, H - 118 + 1, step):
+        s.append(_dot(82, y, 2.2, GOLD, .55))
+        s.append(_dot(W - 82, y, 2.2, GOLD, .55))
+    return '\n'.join(s)
 
 
 def _crest(y, flip=1):
@@ -158,6 +209,11 @@ def _dust(cx, cy):
     s.append(_star4(cx - 205, cy - 155, 9, sw=1.8, fill=GOLD))
     s.append(_star4(cx + 195, cy + 165, 8, sw=1.8, fill=GOLD))
     s.append(_star4(cx + 205, cy - 150, 7, sw=1.6, fill=GOLD))
+    for k in range(18):
+        a = math.radians(k * 20 + 17)
+        r = 176 + (k % 3) * 26
+        s.append(_dot(cx + r * math.cos(a), cy + r * math.sin(a),
+                      1.7 if k % 2 else 2.2, GOLD, .34 if k % 2 else .5))
     return '\n'.join(s)
 
 
@@ -168,10 +224,18 @@ def draw():
                 f'stroke="url(#g)" stroke-width="6.8"/>')
     body.append(f'<rect x="58" y="58" width="{W-116}" height="{H-116}" rx="6" fill="none" '
                 f'stroke="#c9a35b" stroke-width="2.8" opacity=".65"/>')
+    body.append(_beaded_inner())
     body.append(_corners())
     body.append(_crest(126, 1))
     body.append(_crest(1494, -1))
     body.append(_ring(cx, cy))
+    body.append(f'<ellipse cx="{cx}" cy="{cy}" rx="214" ry="140" '
+                f'transform="rotate(-28 {cx} {cy})" fill="none" stroke="{GOLD}" '
+                f'stroke-width="1.8" opacity=".34"/>')
+    body.append(f'<ellipse cx="{cx}" cy="{cy}" rx="214" ry="140" '
+                f'transform="rotate(62 {cx} {cy})" fill="none" stroke="{GOLD}" '
+                f'stroke-width="1.6" opacity=".22"/>')
     body.append(_dipper(cx, cy, 102, -24, 10.2, 6.4))
     body.append(_dust(cx, cy))
-    return document('紫薇星曜 · 二十八宿星盘', '\n'.join(body))
+    body = '\n'.join(body).replace('#c9a35b', GOLD)
+    return _document('紫薇星曜 · 二十八宿星盘', _thicken(body))
