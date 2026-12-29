@@ -78,6 +78,9 @@ def build_pack(deck, meta, faces_dir, out_path):
             'cards': [],
         },
     }
+    # 立体材质及随牌背取色结果随包下发；未配置的牌组沿用旧格式。
+    if deck.get('paper'):
+        manifest['deck']['paper'] = deck['paper']
     # 牌组说明随包下发（结构同内置牌组的 manual），装好后牌库里的「说明」直接读它。
     if deck.get('manual'):
         manifest['deck']['manual'] = deck['manual']
