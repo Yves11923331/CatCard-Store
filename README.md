@@ -21,10 +21,10 @@
 
 ## 怎么选
 
-| [光锥 · 全部](decks/lightcone/RIGHTS.md) | [命途牌组](decks/mingtu/RIGHTS.md) | [紫薇星曜](decks/ziwei28/RIGHTS.md) |
+| [光锥 · 全部](decks/lightcone/RIGHTS.md) | [命途 · 樱粉花格](decks/mingtu/RIGHTS.md) / [星轨光圈](decks/mingtunight/RIGHTS.md) | [紫薇星曜](decks/ziwei28/RIGHTS.md) |
 |:---:|:---:|:---:|
-| <img src="covers/lightcone.jpg" width="160" alt="光锥合集封面"> | <img src="covers/mingtu.jpg" width="160" alt="命途封面"> | <img src="covers/ziwei28.jpg" width="160" alt="紫薇星曜封面"> |
-| **172 张** · 26.8 MiB | **72 张** · 1.9 MiB | **32 张** · 0.75 MiB |
+| <img src="covers/lightcone.jpg" width="160" alt="光锥合集封面"> | <img src="covers/mingtu.jpg" width="98" alt="樱粉花格"><img src="covers/mingtunight.jpg" width="98" alt="星轨光圈"> | <img src="covers/ziwei28.jpg" width="160" alt="紫薇星曜封面"> |
+| **172 张** · 26.8 MiB | **各 72 张** · 15.5 / 37.8 MiB | **32 张** · 0.75 MiB |
 | 先看满版插画，再读故事 | 从十八条命途抽一个符号 | 从黑底金线北斗读星名和星性 |
 
 ### 洄书 · 一排牌，两个人的心声
@@ -82,7 +82,10 @@
 
 ### 命途和星曜 · 换一种读法
 
-**命途 1.2.0** 由十八条命途组成，每条四张（Ⅰ 至 Ⅳ），共 72 张。牌面文字为素字，读牌提示与素材声明收在牌库的「说明」里。牌背补全了一缕头发的粉白渐变填色，纯美图案的镜柄缩短 25%。
+**命途 1.3.0** 有两种配色，均为十八条命途、每条 Ⅰ 至 Ⅳ 四阶，共 72 张。两版共用棘角破镜「纯美」图腾，可同时安装。新装默认不分正逆位；牌名和阶级已印在图中，软件的牌名和关键词叠字默认关闭。读牌方法见牌库「说明」。
+
+- [樱粉花格 1.3.0](packs/mingtu/1.3.0.zip) · 15.5 MiB。原命途牌组的更新版，梅色符号搭配四瓣花与粉色格纹。
+- [星轨光圈 1.3.0](packs/mingtunight/1.3.0.zip) · 37.8 MiB。独立安装，深蓝底配暖白与金色，外圈刻度呼应十八条命途。
 
 **紫薇星曜 1.5.0** 收录十四主星（北斗六、南斗六、中天二）、六吉、六煞、禄存、天马与四化，共 32 张。黑底金线重工星盘牌背：北斗居中、二十八宿环列；金线提亮加粗并补内圈珠点与双轨星轨。牌面按星类分图：北斗、南斗、日、月、辅星、煞星、禄马、四化，中段留给星名与关键词，文字仍可在猫卡中编辑。
 
@@ -110,7 +113,7 @@
 ## 来源、许可与联系
 
 - **光锥**：索引与图文来源见 [Mar-7th/StarRailRes · 03907e79](https://github.com/Mar-7th/StarRailRes/tree/03907e79) 和 [上游许可全文](AGPL-3.0.txt)。上游项目的 AGPL-3.0 不代表游戏权利人对二创的授权。图片裁切、编码和故事文本的整理方式见 [光锥说明](decks/lightcone/RIGHTS.md)。
-- **命途**：含命途图标、重绘的三月七牌背和 AI 辅助重绘的部分牌面，见 [来源说明](decks/mingtu/RIGHTS.md)。**紫薇星曜**的文字和插画另见 [使用条件](decks/ziwei28/RIGHTS.md)。
+- **命途**：含命途图标、重绘的三月七牌背和 AI 辅助重绘的部分牌面，见 [樱粉花格说明](decks/mingtu/RIGHTS.md) 与 [星轨光圈说明](decks/mingtunight/RIGHTS.md)。**紫薇星曜**的文字和插画另见 [使用条件](decks/ziwei28/RIGHTS.md)。
 - **洄书**的双向图版用自编程序绘制，牌文和图像有生成式 AI 辅助。供个人非商业使用，见[创作与使用说明](decks/huishu/RIGHTS.md)。
 - **棱光塔罗**沿用传统塔罗意象，程序绘制的原创插画和中文牌义有生成式 AI 辅助。供个人非商业使用，见[创作与使用说明](decks/prism78/RIGHTS.md)。
 - [MIT](LICENSE) 只覆盖本仓库自编脚本，不覆盖牌组、封面、横幅图像、牌包或第三方素材。各副牌的权利说明已在本页列出，下载包也附有 `NOTICE` 和 `RIGHTS.md`。
