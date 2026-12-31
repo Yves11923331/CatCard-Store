@@ -20,7 +20,8 @@ def plot(args):
     dest = d / ("_back.webp" if i < 0 else f"{i:02}.webp")
     im.save(dest, format="WEBP", lossless=True, method=4)
     with Image.open(dest) as read:
-        assert read.size == (1080, 1620) and read.convert("RGB").tobytes() == im.tobytes()
+        assert read.size == ((1080, 1620) if i < 0 else (1440, 2160))
+        assert read.convert("RGB").tobytes() == im.tobytes()
 
 
 def build(out, jobs, reuse=False):
@@ -67,7 +68,7 @@ def build(out, jobs, reuse=False):
     )
     meta = dict(
         id=ID,
-        version="1.5.0",
+        version="1.6.0",
         author="猫卡",
         tags=["塔罗", "原创", "韦特体系", "正逆位"],
         summary="愚者迈向悬崖，隐者提灯照路，星星把水倾入池塘和泥土。78 张彩色几何插画，按猫卡的 2∶3 牌面重新构图。中英文牌名和编号印在画面上，感情和工作各有正逆位解读。78 个双牌实战案例，每例只改变第一张牌的方向，方便对照。",
@@ -76,7 +77,7 @@ def build(out, jobs, reuse=False):
         attribution="猫卡原创几何插画与中文牌义，采用传统塔罗意象，由生成式 AI 辅助设计和编写绘图程序。字形采用 Noto Serif CJK SC。",
         minAppVersion="3.0.5",
         order=80,
-        updatedAt="2026-12-24",
+        updatedAt="2026-12-31",
     )
     write_json(d / "deck.json", manifest)
     write_json(d / "meta.json", meta)

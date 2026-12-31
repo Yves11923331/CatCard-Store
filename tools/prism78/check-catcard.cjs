@@ -34,7 +34,7 @@ try {
       return r.fulfill({path:file,headers:{'access-control-allow-origin':'*'}});
     });
     await page.addInitScript(()=>{
-      ['moka.tut.pull.v1','moka.tut.pull.zhouyi.v1','moka.tut.zhouyi.v1','moka.tut.reset'].forEach(k=>localStorage.setItem(k,'1'));
+      ['moka.tut.gestures.v1','moka.tut.pull.v1','moka.tut.pull.zhouyi.v1','moka.tut.zhouyi.v1','moka.tut.reset'].forEach(k=>localStorage.setItem(k,'1'));
       Object.defineProperty(navigator,'onLine',{get:()=>!localStorage.simOffline});
     });
     const boot=async()=>{
@@ -84,7 +84,7 @@ try {
           border:[d.backEdge,d.faceEdge],names:d.cards.map(c=>[c.name,c.keyword,c.meaning,c.faceText,c.nameOn,c.kwOn])};
       });
       assert.equal(result.store,how==='shop'?'prism78':null);
-      assert.deepEqual(result.images,Array(79).fill([1080,1620]));
+      assert.deepEqual(result.images,[[1080,1620],...Array(78).fill([1440,2160])]);
       assert.equal(result.rev,true);
       assert.deepEqual(result.border,[false,false]);
       assert.deepEqual(result.names,deck.cards.map(c=>[c.name,c.keyword,c.meaning,c.faceText,false,false]));
@@ -113,7 +113,7 @@ try {
       assert.equal(new Set(table.tableCardIds).size,3);
       assert.equal(await page.locator('#desk-canvas .tcard.flipped').count(),3);
       await snap('table');
-      await page.locator('#desk-canvas .tcard').nth(1).click();
+      await page.locator('#desk-canvas .tcard').nth(1).dblclick();
       await page.waitForSelector('#meaning-layer:not(.is-hidden)');
       const body=await page.textContent('.meaning-body');
       assert(['正位','逆位','感情','工作','实战','阿卡纳'].every(k=>body.includes(k)));
@@ -155,6 +155,7 @@ try {
       assert.equal(measured[0]*3,measured[1]*2);
       console.log('card',measured);
       await page.click('#mh-face');
+      await page.waitForSelector('.mv-face',{state:'visible'});
       await page.waitForTimeout(370);await snap('zoom');
       console.log(how,'✓ install, persistent offline reload, 79/79 image decodes, 78/78 texts, three draws, flip, drag, definition and zoom');
     }catch(error){

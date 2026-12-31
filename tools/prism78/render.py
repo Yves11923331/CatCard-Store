@@ -137,7 +137,7 @@ def label(im, i):
     return im
 
 
-def make(i, k=3):
+def make(i, k=4):
     return label(tint(paint(document(i), k)), i)
 
 

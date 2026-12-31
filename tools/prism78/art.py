@@ -347,6 +347,7 @@ def coin(x, y, z=1, a=0):
     g(x, y, z, a)
     c(0, 0, 40, I)
     c(0, 0, 37.5, G)
+    c(0, 0, 36.6, 'none', '#A14C24', 1.2)
     c(0, 0, 31, Y, O, 2)
     # 镜面在左上受光。弧边与星形分开，缩小后仍然能读出五角。
     p("M-29 6A29.6 29.6 0 0 1 6 -29Z", light(Y, 0.57))
@@ -360,17 +361,28 @@ def coin(x, y, z=1, a=0):
         end()
     for i in range(24):
         g(0, 0, 1, i * 15)
-        c(0, -34.5, 1.25, W if i % 2 == 0 else O)
+        p('M-3.8 -33.8L0 -36.6L3.8 -33.8L0 -32Z', '#CB6220' if i % 2 else Y)
+        l('M-3.8 -33.8L0 -36.6L2.4 -34.9', W, .82)
+        c(0, -34.3, 1.05, W if i % 2 else O)
         end()
     pts = [(round(26 * sin(t * 4 * pi / 5), 2), round(-26 * cos(t * 4 * pi / 5), 2)) for t in range(5)]
     outline = "M" + " ".join("%s %s" % e for e in pts) + "Z"
     g(0, 1.7)
     l(outline, O, 4)
     end()
-    l(outline, J, 3.8)
+    l(outline, I, 4.3)
+    l(outline, J, 3.1)
+    for turn in range(5):
+        g(0, 0, 1, turn*72)
+        p('M0 -24L1 -18L-.9 -15Z M-14 -1L-18 5L-26 1Z', '#FFED94')
+        l('M.1 -23L11 10', '#55BD9B', .9)
+        l('M-5 -15Q0 -19 5 -15', '#BC5824', .8)
+        end()
     for t in range(5):
         c(*pts[t], 2.35, J)
-    c(0, 0, 4, G)
+    c(0, 0, 6.2, '#B45322')
+    c(0, 0, 5.1, W)
+    c(0, 0, 4.2, T)
     sparkle(0, 0, 4, W)
     l("M-29 -15Q-22 -29 -9 -31", W, 1.7)
     end()
@@ -413,6 +425,21 @@ def cup(x, y, z=1, a=0, flip=False):
         l("M8 29L16 30", Y, 1.35)
         end()
     l("M-4 8H4M-4 24H4", D, 1.35)
+    # 珐琅口沿、贝壳形锤纹与镂空卷耳。
+    for mirrored in (False, True):
+        g(0, 0, 1, 0, mirrored)
+        p('M6 -24H30L28 -19H8Z', '#983551')
+        for x in (11, 17, 23):
+            p(f'M{x-2.7} -21.6l2.7 -2.1l2.7 2.1l-2.7 2.1Z', Y)
+        l('M10 -10Q19 -11 26 -15Q21 -4 8 2L17 -7Z', '#B34F22', 1)
+        l('M10 -9Q17 -8 21 -11M6 5Q22 1 27 -11', W, 1.15)
+        l('M31 -15C42 -22 42 -8 36 -11Q34 -12 36 -15', I, 3.2)
+        l('M31 -15C42 -22 42 -8 36 -11Q34 -12 36 -15', Y, 1.45)
+        end()
+    p('M0 -24L9 -11L0 2L-9 -11Z', '#773454', W, .85)
+    jewel(0,-11,7.3,B)
+    p('M0 -18L-4 -10L0 -12L4 -11Z', A)
+    l('M-5 10H5M-5 23H5M-19 34H19', '#74384A', 1.1)
     end()
 
 
@@ -430,6 +457,13 @@ def sword(x, y, z=1, a=0, h=150):
     p("M0 20L-3 10L0 1V20Z", W)
     l("M0 14V9M-7 21L-4 25M7 21L4 25", B, 1.1)
     poly("#F8FDFF", -8, 94 - h, 8, 78 - h, 8, 72 - h, -8, 88 - h)
+    # 冰蓝剑脊，刃面保留连续的银色反射带。
+    p(f'M1 {39-h}L6 {55-h}L3 -6L1 5Z', '#6099D7')
+    l(f'M-7 {55-h}V21M7 {55-h}V21', '#FCFFFF', 1.3)
+    p(f'M-7 {79-h}L7 {63-h}V{69-h}L-7 {85-h}Z', W)
+    if h > 135:
+        l(f'M0 {62-h}V-22M-3 -19L0 -26L3 -19L0 -12Z', '#29518B', 1)
+        p('M0 -23L2 -19L0 -15L-2 -19Z', G)
     rect(-3, 34, 6, 36, D, 2)
     for yy in range(42, 65, 6):
         l(f"M-3 {yy}l6 -3", G, 1.7)
@@ -444,6 +478,12 @@ def sword(x, y, z=1, a=0, h=150):
     jewel(0, 33, 3.5, W)
     c(0, 70, 7, G, I, 2)
     c(-1, 69, 3.5, Y)
+    for side in (False, True):
+        g(0, 0, 1, 0, side)
+        p('M7 31L19 29L14 33L19 36L7 35Z', '#9C412C')
+        l('M8 33H13L17 30M20 35L23 37L28 35', W, 1.2)
+        end()
+    jewel(0, 70, 3.9, D)
     end()
 
 
@@ -473,6 +513,16 @@ def wand(x, y, z=1, a=0, h=188):
     p(f"M2 61L4 50L3 {h*.65-5}L1 {h*.45}Z", R)
     l(f"M-2 {h-38}l3 -6l2 3M-1 {h-29}l3 -5", G, 1.4)
     c(0.1, h - 2, 2.2, Y)
+    # 杖芯两缕顺木纹的藤线，端箍为红铜包金。
+    for y in range(31, int(h)-44, 38):
+        l(f'M-3 {y}c7 9 7 14 2 22q-3 5 0 11', '#9F3D2E', 1.05)
+        l(f'M-2 {y+4}q6 7 1 15', W, .82)
+        p(f'M-3 {y+13}q-1 -5 2 -7q2 4 -2 7Z', '#AE4F25')
+    for y in (15.5,h-12.5):
+        g(0,y)
+        p('M-7 0L0 -5L7 0L0 5Z', I, Y, .9)
+        jewel(0,0,2.75,T)
+        end()
     end()
     end()
 
@@ -490,6 +540,13 @@ def crown(x, y, z=1, f=G, a=0):
     p("M0 -34L13 -9L32 -21L26 -1H0Z", blend(f, O, 0.46))
     rect(-29, 0, 58, 8, O, 2)
     rect(-29, 0, 58, 2, Y)
+    for side in (False,True):
+        g(0,0,1,0,side)
+        p('M9 -5L17 -9L32 -23L24 -4Z', '#C04D27')
+        l('M11 -4L29 -19L24 -5H15M3 -30L10 -13', W, 1.2)
+        jewel(20,-8,3.5,T)
+        end()
+    p('M0 -34L4.5 -22L0 -16L-4.5 -22Z', '#A43832', W, .8)
     jewel(0, -7, 9, R)
     for x, y in [(-37, -29), (0, -40), (37, -29)]:
         c(x, y, 4.2, Y)
@@ -585,6 +642,11 @@ def head(x, y, z=1, a=0, hair=I, skin=F, flip=False, style="wave", neck=True, ga
     p("M10 24Q14 25 21 19Q19 26 10 24Z", glow)
     if style in ("wave", "long"):
         l("M-40 -19Q-23 -31 -17 -32M-46 6Q-33 4 -20 -11", light(hair, 0.32), 1.24)
+        p('M-64 -23C-32 -13 -11 -61 16 -31C-16 -52 -29 -9 -64 -23Z',light(hair,.21))
+        l('M-61 9C-28 18 -9 -34 13 -23M-40 10Q-26 5 -19 -5', light(hair,.29), .95)
+        l('M-33 -19Q-20 -33 -8 -34M-32 3L-22 -5', '#EAB171', .84)
+    p('M-10 3Q-6 18 14 26L4 20Z',low)
+    p('M20 -14L23 -4L19 -8L12 -10Z',glow)
     c(-11, 3, 6, skin)
     l("M-14 3Q-10 -1 -9 5", low, 1.3)
     c(-12, 10, 3, G)
@@ -603,6 +665,8 @@ def head(x, y, z=1, a=0, hair=I, skin=F, flip=False, style="wave", neck=True, ga
     p("M10 6Q13 10 3 10Q-4 9 3 6Z", blend(skin, R, 0.29))
     p("M17 13L20 11L24 12L22 15Z", D)
     l("M24 -2L28 5", glow, 1.3)
+    l('M22 7L24 8L26 7M20 16L22 16',low,.85)
+    l('M2 6L4 5M6 7L7 6',glow,.88)
     end()
 
 
@@ -620,6 +684,9 @@ def face(x, y, z=1, hair=I, skin=F, beard=False, alert=False, neckline=None):
     l("M-26 -16Q-15 -35 1 -31M27 -17Q15 -33 8 -31", light(hair, 0.24), 1.7)
     p("M-24 -13Q-5 -14 0 -23Q11 -12 24 -14L22 8Q18 22 0 29Q-18 22 -22 8Z", skin)
     p("M-24 -13Q-17 18 2 28Q-17 24 -23 8Z", low)
+    p('M-23 -13Q-6 -13 0 -22L9 -16Q-4 -18 -12 -11L-21 -9L-18 5Z',blend(skin,E,.28))
+    p('M5 -13L18 -10L11 -9L4 -6Z M18 4L21 1L19 9L12 16Z',light(skin,.38))
+    l('M-29 -10Q-25 -27 -6 -29M29 -10Q24 -26 11 -27', light(hair,.35), 1)
     for d in (-1, 1):
         g(0, 0, 1, 0, d < 0)
         oval(24, 5, 3.8, 5.4, skin)

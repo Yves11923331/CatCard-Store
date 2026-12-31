@@ -64,7 +64,7 @@ def check():
             raw = z.read(member)
             assert raw == (DECK / "faces" / filename).read_bytes(), filename
             assert raw[12:16] == b"VP8L", f"{filename} 需要使用无损 WebP"
-            im = decode(raw, "WEBP", (1080, 1620))
+            im = decode(raw, "WEBP", (1080, 1620) if i < 0 else (1440, 2160))
             hashes.add(hashlib.sha256(im.tobytes()).digest())
             if i < 0:
                 assert not ImageChops.difference(im, im.transpose(Image.Transpose.ROTATE_180)).getbbox()
