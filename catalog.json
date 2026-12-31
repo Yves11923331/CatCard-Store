@@ -192,7 +192,7 @@
     {
       "id": "prism78",
       "name": "棱光塔罗",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "author": "猫卡",
       "summary": "愚者迈向悬崖，隐者提灯照路，星星把水倾入池塘和泥土。78 张彩色几何插画，按猫卡的 2∶3 牌面重新构图。中英文牌名和编号印在画面上，感情和工作各有正逆位解读。78 个双牌实战案例，每例只改变第一张牌的方向，方便对照。",
       "tags": [
@@ -203,10 +203,10 @@
       ],
       "order": 80,
       "cardCount": 78,
-      "size": 34364169,
-      "sha256": "af3af73c4f2312c8e91fb734e7e15a2c7872c84c07f9c3980b66319c1b9a46ba",
+      "size": 34428347,
+      "sha256": "cfd477b89c41ed4c3783e3202341196dbefbda90684a2229947b7295e6bd9333",
       "cover": "covers/prism78.jpg",
-      "pack": "packs/prism78/1.6.0.zip",
+      "pack": "packs/prism78/1.6.1.zip",
       "minAppVersion": "3.0.5",
       "license": "供猫卡用户个人非商业使用。详见随包 RIGHTS.md。",
       "attribution": "猫卡原创几何插画与中文牌义，采用传统塔罗意象，由生成式 AI 辅助设计和编写绘图程序。字形采用 Noto Serif CJK SC。",
